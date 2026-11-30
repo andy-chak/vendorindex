@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-12T12:11:27.811Z",
+  "as_of": "2026-11-30T12:31:48.235Z",
   "url": "https://vendorindex.dev/vendor/stripe/",
   "vendor": {
     "id": "stripe",
@@ -148,14 +148,14 @@
     "score": 65,
     "incidents_90d": 7,
     "downloads_trend_pct": -6.6,
-    "last_release_at": "2026-10-29",
+    "last_release_at": "2026-11-19",
     "status_page": "https://status.stripe.com",
     "sources": [
       "https://www.npmjs.com/package/stripe",
       "https://www.stripestatus.com"
     ],
-    "captured_at": "2026-11-12"
+    "captured_at": "2026-11-30"
   },
-  "last_verified": "2026-11-12",
+  "last_verified": "2026-11-30",
   "internet_unverified": null
 }

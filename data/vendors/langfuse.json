@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-12T12:11:27.811Z",
+  "as_of": "2026-11-30T12:31:48.235Z",
   "url": "https://vendorindex.dev/vendor/langfuse/",
   "vendor": {
     "id": "langfuse",
@@ -97,16 +97,16 @@
   "health": {
     "score": 100,
     "incidents_90d": 0,
-    "downloads_trend_pct": 30.4,
+    "downloads_trend_pct": 7.8,
     "last_release_at": "2026-11-05",
     "status_page": "https://status.langfuse.com",
     "sources": [
       "https://pypi.org/project/langfuse/",
       "https://status.langfuse.com"
     ],
-    "captured_at": "2026-11-12"
+    "captured_at": "2026-11-30"
   },
-  "last_verified": "2026-11-04",
+  "last_verified": "2026-11-30",
   "internet_unverified": {
     "sentiment_index": 65,
     "divergence": "none"

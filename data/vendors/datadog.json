@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-12T12:11:27.811Z",
+  "as_of": "2026-11-30T12:31:48.235Z",
   "url": "https://vendorindex.dev/vendor/datadog/",
   "vendor": {
     "id": "datadog",
@@ -147,14 +147,14 @@
     "score": 95,
     "incidents_90d": 0,
     "downloads_trend_pct": -16.5,
-    "last_release_at": "2026-11-05",
+    "last_release_at": "2026-11-24",
     "status_page": "https://status.datadoghq.com",
     "sources": [
       "https://www.npmjs.com/package/dd-trace",
       "https://status.datadoghq.com"
     ],
-    "captured_at": "2026-11-12"
+    "captured_at": "2026-11-30"
   },
-  "last_verified": "2026-11-02",
+  "last_verified": "2026-11-30",
   "internet_unverified": null
 }

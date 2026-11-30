@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-12T12:11:27.811Z",
+  "as_of": "2026-11-30T12:31:48.235Z",
   "url": "https://vendorindex.dev/vendor/betterstack/",
   "vendor": {
     "id": "betterstack",
@@ -117,15 +117,15 @@
   "health": {
     "score": 100,
     "incidents_90d": 0,
-    "downloads_trend_pct": 27.6,
+    "downloads_trend_pct": 36.8,
     "last_release_at": "2026-11-06",
     "status_page": "https://status.betterstack.com",
     "sources": [
       "https://www.npmjs.com/package/@logtail/node",
       "https://status.betterstack.com"
     ],
-    "captured_at": "2026-11-12"
+    "captured_at": "2026-11-30"
   },
-  "last_verified": "2026-11-02",
+  "last_verified": "2026-11-30",
   "internet_unverified": null
 }

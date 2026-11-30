@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-12T12:11:27.811Z",
+  "as_of": "2026-11-30T12:31:48.235Z",
   "url": "https://vendorindex.dev/category/doc-extraction/",
   "category": {
     "id": "doc-extraction",
@@ -54,7 +54,29 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "marker",
+          "total": 88.5,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "parse-10k",
+              "name": "Layout parse (10k pages/mo)",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -76,7 +98,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -98,29 +120,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
-          "staleness": "fresh",
-          "divergence": "none"
-        },
-        {
-          "vendor": "marker",
-          "total": 87.75,
-          "insufficient_data": false,
-          "costs": [
-            {
-              "volume": 10000,
-              "monthly": 0
-            }
-          ],
-          "profile_costs": [
-            {
-              "id": "parse-10k",
-              "name": "Layout parse (10k pages/mo)",
-              "monthly": 0
-            }
-          ],
-          "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -142,7 +142,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -164,7 +164,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -186,7 +186,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -208,7 +208,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -230,7 +230,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -252,7 +252,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -274,7 +274,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -296,7 +296,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -318,7 +318,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         }
@@ -371,7 +371,29 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "marker",
+          "total": 88.7,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "parse-10k",
+              "name": "Layout parse (10k pages/mo)",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -393,7 +415,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -415,29 +437,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
-          "staleness": "fresh",
-          "divergence": "none"
-        },
-        {
-          "vendor": "marker",
-          "total": 87.95,
-          "insufficient_data": false,
-          "costs": [
-            {
-              "volume": 10000,
-              "monthly": 0
-            }
-          ],
-          "profile_costs": [
-            {
-              "id": "parse-10k",
-              "name": "Layout parse (10k pages/mo)",
-              "monthly": 0
-            }
-          ],
-          "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -459,7 +459,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -481,7 +481,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -503,7 +503,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -525,7 +525,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -547,7 +547,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -569,7 +569,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -591,7 +591,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -613,7 +613,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -635,7 +635,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-03",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         }

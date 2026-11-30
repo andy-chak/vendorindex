@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-12T12:11:27.811Z",
+  "as_of": "2026-11-30T12:31:48.235Z",
   "url": "https://vendorindex.dev/vendor/mistral-embed/",
   "vendor": {
     "id": "mistral-embed",
@@ -100,15 +100,15 @@
   "health": {
     "score": 100,
     "incidents_90d": 0,
-    "downloads_trend_pct": -2.3,
-    "last_release_at": "2026-11-01",
+    "downloads_trend_pct": -1,
+    "last_release_at": "2026-11-24",
     "status_page": "https://status.mistral.ai",
     "sources": [
       "https://pypi.org/project/mistralai/",
       "https://status.mistral.ai"
     ],
-    "captured_at": "2026-11-12"
+    "captured_at": "2026-11-30"
   },
-  "last_verified": "2026-11-02",
+  "last_verified": "2026-11-30",
   "internet_unverified": null
 }

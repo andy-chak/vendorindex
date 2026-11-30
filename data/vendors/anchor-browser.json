@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-12T12:11:27.811Z",
+  "as_of": "2026-11-30T12:31:48.235Z",
   "url": "https://vendorindex.dev/vendor/anchor-browser/",
   "vendor": {
     "id": "anchor-browser",
@@ -41,7 +41,7 @@
     }
   ],
   "score": {
-    "total": 76.76,
+    "total": 76.26,
     "dimensions": [
       {
         "dimension": "fit",
@@ -71,7 +71,7 @@
       },
       {
         "dimension": "health",
-        "value": 95,
+        "value": 90,
         "weight": 0.1,
         "evidence": []
       },
@@ -90,17 +90,17 @@
     }
   ],
   "health": {
-    "score": 95,
+    "score": 90,
     "incidents_90d": 0,
-    "downloads_trend_pct": -19.2,
+    "downloads_trend_pct": -29.9,
     "last_release_at": "2026-07-26",
     "status_page": null,
     "sources": [
       "https://www.npmjs.com/package/anchorbrowser",
       "https://docs.anchorbrowser.io"
     ],
-    "captured_at": "2026-11-12"
+    "captured_at": "2026-11-30"
   },
-  "last_verified": "2026-11-04",
+  "last_verified": "2026-11-30",
   "internet_unverified": null
 }

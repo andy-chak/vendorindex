@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-12T12:11:27.811Z",
+  "as_of": "2026-11-30T12:31:48.235Z",
   "url": "https://vendorindex.dev/vendor/sendgrid/",
   "vendor": {
     "id": "sendgrid",
@@ -106,7 +106,7 @@
     }
   ],
   "score": {
-    "total": 83.35,
+    "total": 63.35,
     "dimensions": [
       {
         "dimension": "fit",
@@ -122,7 +122,7 @@
       },
       {
         "dimension": "integration",
-        "value": 100,
+        "value": 0,
         "weight": 0.2,
         "evidence": []
       },
@@ -172,11 +172,11 @@
       "https://www.npmjs.com/package/@sendgrid/mail",
       "https://status.twilio.com"
     ],
-    "captured_at": "2026-11-12"
+    "captured_at": "2026-11-30"
   },
-  "last_verified": "2026-11-12",
+  "last_verified": "2026-11-30",
   "internet_unverified": {
     "sentiment_index": -30,
-    "divergence": "we_rate_higher"
+    "divergence": "none"
   }
 }

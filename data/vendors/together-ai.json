@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-12T12:11:27.811Z",
+  "as_of": "2026-11-30T12:31:48.235Z",
   "url": "https://vendorindex.dev/vendor/together-ai/",
   "vendor": {
     "id": "together-ai",
@@ -106,15 +106,15 @@
   "health": {
     "score": 100,
     "incidents_90d": 0,
-    "downloads_trend_pct": 20.6,
-    "last_release_at": "2026-11-04",
+    "downloads_trend_pct": 4,
+    "last_release_at": "2026-11-25",
     "status_page": "https://status.together.ai",
     "sources": [
       "https://pypi.org/project/together/",
       "https://status.together.ai"
     ],
-    "captured_at": "2026-11-12"
+    "captured_at": "2026-11-30"
   },
-  "last_verified": "2026-11-03",
+  "last_verified": "2026-11-30",
   "internet_unverified": null
 }

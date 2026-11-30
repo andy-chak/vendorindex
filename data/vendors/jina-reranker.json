@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-12T12:11:27.811Z",
+  "as_of": "2026-11-30T12:31:48.235Z",
   "url": "https://vendorindex.dev/vendor/jina-reranker/",
   "vendor": {
     "id": "jina-reranker",
@@ -92,6 +92,6 @@
     ],
     "captured_at": "2026-11-04"
   },
-  "last_verified": "2026-11-04",
+  "last_verified": "2026-11-30",
   "internet_unverified": null
 }

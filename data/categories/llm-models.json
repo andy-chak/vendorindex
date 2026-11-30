@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-12T12:11:27.811Z",
+  "as_of": "2026-11-30T12:31:48.235Z",
   "url": "https://vendorindex.dev/category/llm-models/",
   "category": {
     "id": "llm-models",
@@ -37,33 +37,6 @@
       ],
       "ranking": [
         {
-          "vendor": "gemini-4-argon",
-          "total": 78.87,
-          "insufficient_data": false,
-          "costs": [
-            {
-              "volume": 10,
-              "monthly": 100
-            }
-          ],
-          "profile_costs": [
-            {
-              "id": "coding",
-              "name": "Coding (50M in / 10M out)",
-              "monthly": 200
-            },
-            {
-              "id": "bulk",
-              "name": "Bulk extract (100M in / 5M out)",
-              "monthly": 250
-            }
-          ],
-          "free_tier": true,
-          "last_verified": "2026-11-02",
-          "staleness": "fresh",
-          "divergence": "none"
-        },
-        {
           "vendor": "claude-opus-5-5",
           "total": 76.89,
           "insufficient_data": false,
@@ -86,7 +59,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-02",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -113,7 +86,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-02",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -140,7 +113,34 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-02",
+          "last_verified": "2026-11-30",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "gemini-4-argon",
+          "total": 75.84,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10,
+              "monthly": 200
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "coding",
+              "name": "Coding (50M in / 10M out)",
+              "monthly": 400
+            },
+            {
+              "id": "bulk",
+              "name": "Bulk extract (100M in / 5M out)",
+              "monthly": 500
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -167,7 +167,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-02",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -194,7 +194,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-02",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         }
@@ -252,7 +252,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-02",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -279,7 +279,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-02",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -306,34 +306,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-02",
-          "staleness": "fresh",
-          "divergence": "none"
-        },
-        {
-          "vendor": "gemini-4-argon",
-          "total": 75.12,
-          "insufficient_data": false,
-          "costs": [
-            {
-              "volume": 10,
-              "monthly": 100
-            }
-          ],
-          "profile_costs": [
-            {
-              "id": "coding",
-              "name": "Coding (50M in / 10M out)",
-              "monthly": 200
-            },
-            {
-              "id": "bulk",
-              "name": "Bulk extract (100M in / 5M out)",
-              "monthly": 250
-            }
-          ],
-          "free_tier": true,
-          "last_verified": "2026-11-02",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -360,7 +333,34 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-02",
+          "last_verified": "2026-11-30",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "gemini-4-argon",
+          "total": 67.04,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10,
+              "monthly": 200
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "coding",
+              "name": "Coding (50M in / 10M out)",
+              "monthly": 400
+            },
+            {
+              "id": "bulk",
+              "name": "Bulk extract (100M in / 5M out)",
+              "monthly": 500
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -387,7 +387,7 @@
             }
           ],
           "free_tier": true,
-          "last_verified": "2026-11-02",
+          "last_verified": "2026-11-30",
           "staleness": "fresh",
           "divergence": "none"
         }

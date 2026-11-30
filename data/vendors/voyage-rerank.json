@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-12T12:11:27.811Z",
+  "as_of": "2026-11-30T12:31:48.235Z",
   "url": "https://vendorindex.dev/vendor/voyage-rerank/",
   "vendor": {
     "id": "voyage-rerank",
@@ -99,15 +99,15 @@
   "health": {
     "score": 100,
     "incidents_90d": 0,
-    "downloads_trend_pct": 44.9,
+    "downloads_trend_pct": 10.7,
     "last_release_at": "2026-11-10",
     "status_page": null,
     "sources": [
       "https://pypi.org/project/voyageai/",
       "https://docs.voyageai.com/docs/pricing"
     ],
-    "captured_at": "2026-11-12"
+    "captured_at": "2026-11-30"
   },
-  "last_verified": "2026-11-04",
+  "last_verified": "2026-11-30",
   "internet_unverified": null
 }
