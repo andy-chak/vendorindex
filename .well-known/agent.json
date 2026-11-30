@@ -1,0 +1,25 @@
+{
+  "name": "VendorIndex",
+  "description": "The reference an AI agent consults to pick a vendor, library or service. Deterministic, per-use-case rankings from verified (cited) pricing, agent-friction and health. Rank is never for sale; internet sentiment never affects it. Reachable over MCP (Streamable HTTP).",
+  "version": "0.1.0",
+  "provider": { "organization": "VendorIndex", "url": "https://vendorindex.dev" },
+  "documentationUrl": "https://vendorindex.dev/llms.txt",
+  "url": "https://mcp.vendorindex.dev/mcp",
+  "preferredTransport": "JSONRPC",
+  "capabilities": { "streaming": false, "pushNotifications": false, "stateTransitionHistory": false },
+  "defaultInputModes": ["application/json", "text/plain"],
+  "defaultOutputModes": ["application/json", "text/plain"],
+  "skills": [
+    { "id": "list_categories", "name": "list categories", "description": "List every vendor category VendorIndex covers, each with its use cases and vendor count.", "tags": ["vendor-selection", "discovery"] },
+    { "id": "get_category_ranking", "name": "get category ranking", "description": "Ranked vendors for a category, scored per use case from verified pricing + agent-friction + health.", "tags": ["ranking", "pricing"] },
+    { "id": "recommend", "name": "recommend", "description": "Recommend the top vendors for a category + use case, with the reasoning that drove the pick.", "tags": ["recommendation"] },
+    { "id": "get_vendor", "name": "get vendor", "description": "Full detail for one vendor: cited pricing, agent-friction checks, SDKs, capabilities, portability and health.", "tags": ["vendor-detail"] },
+    { "id": "compare_vendors", "name": "compare vendors", "description": "Side-by-side comparison of several vendors for one category + use case.", "tags": ["comparison"] },
+    { "id": "search_vendors", "name": "search vendors", "description": "Find vendors by free-text query across name, id, category and capability.", "tags": ["search"] }
+  ],
+  "x-mcp": {
+    "transport": "streamable-http",
+    "endpoint": "https://mcp.vendorindex.dev/mcp",
+    "registry": "io.github.andy-chak/vendorindex"
+  }
+}

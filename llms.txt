@@ -10,6 +10,8 @@
 - Vendor detail: /data/vendors/<vendor>.json
 - Price/data-change feed (RSS): /feed.xml
 - MCP server (tools: search/compare/recommend/rank): https://mcp.vendorindex.dev (POST /mcp)
+- Agent card (A2A-style): /.well-known/agent-card.json
+- AI catalog manifest: /.well-known/ai-catalog.json
 
 ## Key pages
 - Task pages: /task/send-<category>-from-<framework>/

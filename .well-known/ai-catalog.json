@@ -1,0 +1,21 @@
+{
+  "name": "VendorIndex",
+  "description": "The reference an AI agent consults to pick a vendor, library or service. Deterministic, per-use-case rankings from verified (cited) pricing, agent-friction and health across vendor infrastructure categories.",
+  "homepage": "https://vendorindex.dev",
+  "documentation": "https://vendorindex.dev/llms.txt",
+  "full_text": "https://vendorindex.dev/llms-full.txt",
+  "feed": "https://vendorindex.dev/feed.xml",
+  "mcp": {
+    "transport": "streamable-http",
+    "endpoint": "https://mcp.vendorindex.dev/mcp",
+    "registry": "io.github.andy-chak/vendorindex",
+    "agent_card": "https://vendorindex.dev/.well-known/agent-card.json"
+  },
+  "data": {
+    "categories_index": "https://vendorindex.dev/data/categories/<category>.json",
+    "vendor_detail": "https://vendorindex.dev/data/vendors/<vendor>.json",
+    "sitemap": "https://vendorindex.dev/sitemap.xml"
+  },
+  "license": "Rankings are deterministic and cited; rank is never for sale. Internet sentiment is unverified and never affects rank.",
+  "source_repo": "https://github.com/andy-chak/vendorindex"
+}

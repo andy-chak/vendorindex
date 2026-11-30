@@ -1,0 +1,9 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["andy-chak"],
+  "name": "vendorindex",
+  "description": "The reference AI agents consult to pick a vendor/library/service — cited pricing + deterministic per-use-case rankings.",
+  "transport": "streamable-http",
+  "url": "https://mcp.vendorindex.dev/mcp",
+  "keywords": ["vendor-selection", "pricing", "rankings", "rag", "agents", "comparison"]
+}
