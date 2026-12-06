@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30T12:51:23.513Z",
+  "as_of": "2026-12-06T18:35:19.512Z",
   "url": "https://vendorindex.dev/vendor/workos/",
   "vendor": {
     "id": "workos",
@@ -169,13 +169,13 @@
     "score": 85,
     "incidents_90d": 3,
     "downloads_trend_pct": -4.5,
-    "last_release_at": "2026-11-19",
+    "last_release_at": "2026-12-04",
     "status_page": "https://status.workos.com",
     "sources": [
       "https://www.npmjs.com/package/@workos-inc/node",
       "https://status.workos.com"
     ],
-    "captured_at": "2026-11-30"
+    "captured_at": "2026-12-06"
   },
   "last_verified": "2026-11-30",
   "internet_unverified": null

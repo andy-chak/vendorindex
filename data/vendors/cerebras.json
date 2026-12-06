@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30T12:51:23.513Z",
+  "as_of": "2026-12-06T18:35:19.512Z",
   "url": "https://vendorindex.dev/vendor/cerebras/",
   "vendor": {
     "id": "cerebras",
@@ -104,14 +104,14 @@
   "health": {
     "score": 100,
     "incidents_90d": 0,
-    "downloads_trend_pct": -8.4,
+    "downloads_trend_pct": -6.1,
     "last_release_at": "2026-11-25",
     "status_page": "https://status.cerebras.ai",
     "sources": [
       "https://pypi.org/project/cerebras-cloud-sdk/",
       "https://status.cerebras.ai"
     ],
-    "captured_at": "2026-11-30"
+    "captured_at": "2026-12-06"
   },
   "last_verified": "2026-11-30",
   "internet_unverified": null

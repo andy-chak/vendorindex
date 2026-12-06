@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30T12:51:23.513Z",
+  "as_of": "2026-12-06T18:35:19.512Z",
   "url": "https://vendorindex.dev/vendor/fireworks-ai/",
   "vendor": {
     "id": "fireworks-ai",
@@ -106,14 +106,14 @@
   "health": {
     "score": 100,
     "incidents_90d": 0,
-    "downloads_trend_pct": 5.8,
-    "last_release_at": "2026-11-30",
+    "downloads_trend_pct": -3.3,
+    "last_release_at": "2026-12-02",
     "status_page": "https://status.fireworks.ai",
     "sources": [
       "https://pypi.org/project/fireworks-ai/",
       "https://status.fireworks.ai"
     ],
-    "captured_at": "2026-11-30"
+    "captured_at": "2026-12-06"
   },
   "last_verified": "2026-11-30",
   "internet_unverified": null

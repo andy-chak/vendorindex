@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30T12:51:23.513Z",
+  "as_of": "2026-12-06T18:35:19.512Z",
   "url": "https://vendorindex.dev/vendor/claude-haiku-5-5/",
   "vendor": {
     "id": "claude-haiku-5-5",
@@ -127,13 +127,13 @@
     "score": 100,
     "incidents_90d": 0,
     "downloads_trend_pct": 7.5,
-    "last_release_at": "2026-11-24",
+    "last_release_at": "2026-12-03",
     "status_page": "https://status.claude.com",
     "sources": [
       "https://www.npmjs.com/package/@anthropic-ai/sdk",
       "https://status.claude.com"
     ],
-    "captured_at": "2026-11-30"
+    "captured_at": "2026-12-06"
   },
   "last_verified": "2026-11-30",
   "internet_unverified": null

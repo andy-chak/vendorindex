@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30T12:51:23.513Z",
+  "as_of": "2026-12-06T18:35:19.512Z",
   "url": "https://vendorindex.dev/vendor/sentry/",
   "vendor": {
     "id": "sentry",
@@ -133,13 +133,13 @@
     "score": 100,
     "incidents_90d": 0,
     "downloads_trend_pct": -9.4,
-    "last_release_at": "2026-11-30",
+    "last_release_at": "2026-12-02",
     "status_page": "https://status.sentry.io",
     "sources": [
       "https://www.npmjs.com/package/@sentry/node",
       "https://status.sentry.io"
     ],
-    "captured_at": "2026-11-30"
+    "captured_at": "2026-12-06"
   },
   "last_verified": "2026-11-30",
   "internet_unverified": null

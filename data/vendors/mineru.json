@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30T12:51:23.513Z",
+  "as_of": "2026-12-06T18:35:19.512Z",
   "url": "https://vendorindex.dev/vendor/mineru/",
   "vendor": {
     "id": "mineru",
@@ -86,14 +86,14 @@
   "health": {
     "score": 100,
     "incidents_90d": 0,
-    "downloads_trend_pct": 8.7,
-    "last_release_at": "2026-11-16",
+    "downloads_trend_pct": 9.6,
+    "last_release_at": "2026-12-01",
     "status_page": null,
     "sources": [
       "https://pypi.org/project/mineru/",
       "https://github.com/opendatalab/MinerU/releases"
     ],
-    "captured_at": "2026-11-30"
+    "captured_at": "2026-12-06"
   },
   "last_verified": "2026-11-30",
   "internet_unverified": null

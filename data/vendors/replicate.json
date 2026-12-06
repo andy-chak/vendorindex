@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30T12:51:23.513Z",
+  "as_of": "2026-12-06T18:35:19.512Z",
   "url": "https://vendorindex.dev/vendor/replicate/",
   "vendor": {
     "id": "replicate",
@@ -48,7 +48,7 @@
     }
   ],
   "score": {
-    "total": 79.05,
+    "total": 79.55,
     "dimensions": [
       {
         "dimension": "fit",
@@ -78,7 +78,7 @@
       },
       {
         "dimension": "health",
-        "value": 80,
+        "value": 85,
         "weight": 0.1,
         "evidence": []
       },
@@ -97,16 +97,16 @@
     }
   ],
   "health": {
-    "score": 80,
+    "score": 85,
     "incidents_90d": 0,
-    "downloads_trend_pct": -11.3,
+    "downloads_trend_pct": -9.5,
     "last_release_at": "2025-05-27",
     "status_page": "https://www.replicatestatus.com",
     "sources": [
       "https://pypi.org/project/replicate/",
       "https://www.replicatestatus.com"
     ],
-    "captured_at": "2026-11-30"
+    "captured_at": "2026-12-06"
   },
   "last_verified": "2026-11-30",
   "internet_unverified": null

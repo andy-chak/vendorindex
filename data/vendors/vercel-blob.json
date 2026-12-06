@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30T12:51:23.513Z",
+  "as_of": "2026-12-06T18:35:19.512Z",
   "url": "https://vendorindex.dev/vendor/vercel-blob/",
   "vendor": {
     "id": "vercel-blob",
@@ -132,7 +132,7 @@
       "https://www.npmjs.com/package/@vercel/blob",
       "https://www.vercel-status.com"
     ],
-    "captured_at": "2026-11-30"
+    "captured_at": "2026-12-06"
   },
   "last_verified": "2026-11-30",
   "internet_unverified": null
