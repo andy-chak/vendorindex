@@ -2,7 +2,7 @@
 
 > The reference coding agents consult to pick a vendor, library or service. Per-use-case scores (0–100) from verified, cited pricing, agent-friction and health. Rank is never for sale; internet sentiment is unverified and never affects rank.
 
-Generated 2026-12-06 20:03 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
+Generated 2026-12-06 23:21 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
 Remote MCP server: https://mcp.vendorindex.dev (POST /mcp).
 
 ## Headless browsers for agents  (/category/agent-browsers/)
@@ -40,6 +40,14 @@ Primary use case: App user authentication. Cost metric: mau.
 - Descope (descope): score 55.19, $0 @ 1k mau/mo, free tier: yes, verified 2026-12-06
 - Stytch (stytch): score 38.83, $0 @ 1k mau/mo, free tier: yes, verified 2026-12-06
 - Auth0 (auth0): score n/a, $0 @ 1k mau/mo, free tier: yes, verified 2026-11-30
+
+## Background jobs, queues & workflows  (/category/background-jobs/)
+Primary use case: Durable multi-step workflows. Cost metric: executions.
+- Trigger.dev (trigger-dev): score 85.88, $75 @ 1M step-executions/mo, free tier: no, verified 2026-12-06
+- Inngest (inngest): score 82.58, $99 @ 1M step-executions/mo, free tier: no, verified 2026-12-06
+- Temporal (temporal): score 76.5, $200 @ 1M step-executions/mo, free tier: no, verified 2026-12-06
+- BullMQ (bullmq): score 71, $0 @ 1M step-executions/mo, free tier: yes, verified 2026-12-06
+- Upstash QStash (qstash): score 70.25, $10 @ 1M step-executions/mo, free tier: yes, verified 2026-12-06
 
 ## Code sandboxes & agent runtimes  (/category/code-sandboxes/)
 Primary use case: Agent code execution (fast, isolated). Cost metric: vcpu_hours.
@@ -83,6 +91,14 @@ Primary use case: App error tracking. Cost metric: events.
 - Sentry (sentry): score 72.7, $29 @ 50k events/mo, free tier: no, verified 2026-11-30
 - Rollbar (rollbar): score 59.58, $35 @ 50k events/mo, free tier: no, verified 2026-11-30
 - BugSnag (bugsnag): score 51.5, $39 @ 50k events/mo, free tier: no, verified 2026-11-30
+
+## Feature flags & experimentation  (/category/feature-flags/)
+Primary use case: Flags + experimentation. Cost metric: mau.
+- PostHog (posthog): score 91.5, $0 @ 100k MAU/mo, free tier: yes, verified 2026-12-06
+- Statsig (statsig): score 85.8, $150 @ 100k MAU/mo, free tier: no, verified 2026-12-06
+- LaunchDarkly (launchdarkly): score 75, $833 @ 100k MAU/mo, free tier: yes, verified 2026-12-06
+- Flagsmith (flagsmith): score 71, $0 @ 100k MAU/mo, free tier: yes, verified 2026-12-06
+- Unleash (unleash): score 71, $0 @ 100k MAU/mo, free tier: yes, verified 2026-12-06
 
 ## LLM guardrails & safety  (/category/guardrails/)
 Primary use case: Input/output safety filtering. Cost metric: requests.

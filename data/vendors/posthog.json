@@ -1,0 +1,114 @@
+{
+  "as_of": "2026-12-06T23:21:07.242Z",
+  "url": "https://vendorindex.dev/vendor/posthog/",
+  "vendor": {
+    "id": "posthog",
+    "name": "PostHog",
+    "type": "open_source",
+    "categories": [
+      "feature-flags"
+    ],
+    "compliance": [
+      "soc2",
+      "hipaa",
+      "gdpr"
+    ]
+  },
+  "agent_friction": 90,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "posthog",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/posthog/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "posthog-node",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/posthog-node",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "posthog-flags",
+      "name": "Flags (free with analytics)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {
+        "mau": 1000000000
+      },
+      "overages": [],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 91.5,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.38,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.07,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 90,
+        "weight": 0.15,
+        "evidence": [
+          "https://posthog.com/docs"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 100000,
+      "monthly": 0
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 5,
+    "last_release_at": "2026-12-04",
+    "status_page": "https://status.posthog.com",
+    "sources": [
+      "https://pypi.org/project/posthog/",
+      "https://status.posthog.com"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": {
+    "sentiment_index": 60,
+    "divergence": "none"
+  }
+}

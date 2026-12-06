@@ -1,0 +1,111 @@
+{
+  "as_of": "2026-12-06T23:21:07.242Z",
+  "url": "https://vendorindex.dev/vendor/statsig/",
+  "vendor": {
+    "id": "statsig",
+    "name": "Statsig",
+    "type": "saas",
+    "categories": [
+      "feature-flags"
+    ],
+    "compliance": [
+      "soc2",
+      "hipaa",
+      "gdpr"
+    ]
+  },
+  "agent_friction": 80,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "statsig",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/statsig/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "@statsig/statsig-node-core",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/@statsig/statsig-node-core",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "statsig-pro",
+      "name": "Pro (per-project)",
+      "base_price": 150,
+      "billing_period": "month",
+      "included_units": {
+        "mau": 1000000000
+      },
+      "overages": [],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 85.8,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.38,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 81.99,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.07,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 80,
+        "weight": 0.15,
+        "evidence": [
+          "https://docs.statsig.com"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 85,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 100000,
+      "monthly": 150
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 1.6,
+    "last_release_at": "2026-08-19",
+    "status_page": "https://status.statsig.com",
+    "sources": [
+      "https://pypi.org/project/statsig/",
+      "https://status.statsig.com"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}

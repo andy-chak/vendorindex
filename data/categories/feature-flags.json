@@ -1,0 +1,293 @@
+{
+  "as_of": "2026-12-06T23:21:07.242Z",
+  "url": "https://vendorindex.dev/category/feature-flags/",
+  "category": {
+    "id": "feature-flags",
+    "name": "Feature flags & experimentation",
+    "usage_metric": "mau"
+  },
+  "use_cases": [
+    {
+      "id": "flags-experimentation",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.38
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.15
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.07
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.15
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "posthog",
+          "total": 91.5,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ff-100k",
+              "name": "100k MAU/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "statsig",
+          "total": 85.8,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 150
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ff-100k",
+              "name": "100k MAU/mo",
+              "monthly": 150
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "launchdarkly",
+          "total": 75,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 833
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ff-100k",
+              "name": "100k MAU/mo",
+              "monthly": 833
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "flagsmith",
+          "total": 71,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ff-100k",
+              "name": "100k MAU/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "unleash",
+          "total": 71,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ff-100k",
+              "name": "100k MAU/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    },
+    {
+      "id": "cost-efficient-flags",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.12
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.43
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.07
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.13
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "posthog",
+          "total": 91.7,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ff-100k",
+              "name": "100k MAU/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "flagsmith",
+          "total": 90.4,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ff-100k",
+              "name": "100k MAU/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "unleash",
+          "total": 90.4,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ff-100k",
+              "name": "100k MAU/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "statsig",
+          "total": 81.16,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 150
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ff-100k",
+              "name": "100k MAU/mo",
+              "monthly": 150
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "launchdarkly",
+          "total": 47.2,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 833
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ff-100k",
+              "name": "100k MAU/mo",
+              "monthly": 833
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    }
+  ]
+}

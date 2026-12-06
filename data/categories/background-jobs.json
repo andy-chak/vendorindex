@@ -1,0 +1,293 @@
+{
+  "as_of": "2026-12-06T23:21:07.242Z",
+  "url": "https://vendorindex.dev/category/background-jobs/",
+  "category": {
+    "id": "background-jobs",
+    "name": "Background jobs, queues & workflows",
+    "usage_metric": "executions"
+  },
+  "use_cases": [
+    {
+      "id": "durable-workflows",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.38
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.15
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.07
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.15
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "trigger-dev",
+          "total": 85.88,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 75
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "bj-1m",
+              "name": "1M step-executions/mo",
+              "monthly": 75
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "inngest",
+          "total": 82.58,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 99
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "bj-1m",
+              "name": "1M step-executions/mo",
+              "monthly": 99
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "temporal",
+          "total": 76.5,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 200
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "bj-1m",
+              "name": "1M step-executions/mo",
+              "monthly": 200
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "bullmq",
+          "total": 71,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "bj-1m",
+              "name": "1M step-executions/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "qstash",
+          "total": 70.25,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 10
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "bj-1m",
+              "name": "1M step-executions/mo",
+              "monthly": 10
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    },
+    {
+      "id": "cost-efficient-jobs",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.12
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.43
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.07
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.13
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "bullmq",
+          "total": 90.4,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "bj-1m",
+              "name": "1M step-executions/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "qstash",
+          "total": 88.25,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 10
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "bj-1m",
+              "name": "1M step-executions/mo",
+              "monthly": 10
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "trigger-dev",
+          "total": 75.58,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 75
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "bj-1m",
+              "name": "1M step-executions/mo",
+              "monthly": 75
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "inngest",
+          "total": 68.92,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 99
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "bj-1m",
+              "name": "1M step-executions/mo",
+              "monthly": 99
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "temporal",
+          "total": 36.7,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 200
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "bj-1m",
+              "name": "1M step-executions/mo",
+              "monthly": 200
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    }
+  ]
+}

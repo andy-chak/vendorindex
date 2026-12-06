@@ -43,6 +43,27 @@
       <description>new: $0.05/min platform fee; model providers billed at cost or $0 with BYO keys. All-in (STT+LLM+TTS) typically $0.082-0.129/min. Modeled at the platform fee only. — source: https://vapi.ai/pricing (confidence 0.85)</description>
     </item>
     <item>
+      <title>Unleash — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/unleash/</link>
+      <guid isPermaLink="false">obs-unleash-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (Apache-2.0); self-hosted, $0 software. Paid cloud/enterprise is per-seat (~$75/seat). Local flag evaluation keeps user data in your infra. Self-host modeled at $0. — source: https://www.getunleash.io/pricing (confidence 0.85)</description>
+    </item>
+    <item>
+      <title>Trigger.dev — per run pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/trigger-dev/</link>
+      <guid isPermaLink="false">obs-trigger-dev-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Cloud billed per-second of compute + $0.25 per 10,000 runs; Free ($5 usage), Hobby $10/mo, Pro $50/mo. Apache-2.0 self-host is $0 software. Modeled at Pro + run fee (compute extra, flagged). — source: https://trigger.dev/pricing (confidence 0.7)</description>
+    </item>
+    <item>
+      <title>Temporal — per action pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/temporal/</link>
+      <guid isPermaLink="false">obs-temporal-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Temporal Cloud from $200/month, billed per action (each workflow step). ~$2,000-3,000/mo at 50M actions. MIT self-host is $0 software. Modeled at the $200 Cloud floor. — source: https://temporal.io/pricing (confidence 0.75)</description>
+    </item>
+    <item>
       <title>SuperTokens — license cost (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/supertokens/</link>
       <guid isPermaLink="false">obs-supertokens-2026-12-06</guid>
@@ -64,6 +85,13 @@
       <description>new: $7/TB storage ($0.007/GB) + $7/TB egress ($0.007/GB); no API fees. $5/month minimum, 30-day minimum duration, 50 KB minimum billable object. — source: https://www.storj.io/pricing (confidence 0.85)</description>
     </item>
     <item>
+      <title>Statsig — pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/statsig/</link>
+      <guid isPermaLink="false">obs-statsig-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Never bills flag checks. Priced ~$150/project/month + analytics events. Generous free tier. Modeled at $150/project flat for feature-flag use. — source: https://statsig.com/pricing (confidence 0.7)</description>
+    </item>
+    <item>
       <title>Square — transaction fee (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/square/</link>
       <guid isPermaLink="false">obs-square-2026-12-06</guid>
@@ -83,6 +111,20 @@
       <guid isPermaLink="false">obs-qwen4-max-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: Qwen4 Max ~$1.43/1M input, ~$4.28/1M output via Alibaba Model Studio / DashScope. — source: https://www.alibabacloud.com/help/en/model-studio/models (confidence 0.7)</description>
+    </item>
+    <item>
+      <title>Upstash QStash — per message pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/qstash/</link>
+      <guid isPermaLink="false">obs-qstash-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: $1 per 100,000 messages pay-as-you-go (free tier included). Among the cheapest for simple message/webhook/schedule workloads. — source: https://upstash.com/pricing/qstash (confidence 0.85)</description>
+    </item>
+    <item>
+      <title>PostHog — pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/posthog/</link>
+      <guid isPermaLink="false">obs-posthog-ff-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Feature flags are free alongside PostHog analytics (1M events/month free, then from $0.00005/event). MIT, self-hostable for $0. Flags do not add a separate per-MAU charge. — source: https://posthog.com/pricing (confidence 0.8)</description>
     </item>
     <item>
       <title>Portkey — platform fee (2026-12-06)</title>
@@ -169,6 +211,13 @@
       <description>new: Open-source (MIT) proxy; self-hosted, $0 software. No token markup (BYO provider keys pass through at cost). Managed Enterprise tier is custom-priced. You pay your own infra + model spend. — source: https://www.litellm.ai/pricing (confidence 0.9)</description>
     </item>
     <item>
+      <title>LaunchDarkly — per mau pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/launchdarkly/</link>
+      <guid isPermaLink="false">obs-launchdarkly-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Per-seat pricing removed in 2026. Now $10/service connection/month + $8.33 per 1,000 client-side MAU (annual billing). At 100k MAU ≈ $833 + connections. — source: https://launchdarkly.com/pricing (confidence 0.75)</description>
+    </item>
+    <item>
       <title>LanceDB — license cost (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/lancedb/</link>
       <guid isPermaLink="false">obs-lancedb-2026-12-06</guid>
@@ -197,6 +246,13 @@
       <description>new: Kimi K3.1 Pro ~$2.00/1M input, ~$10.00/1M output via the Moonshot platform API. — source: https://platform.moonshot.ai/docs/pricing (confidence 0.7)</description>
     </item>
     <item>
+      <title>Inngest — per execution pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/inngest/</link>
+      <guid isPermaLink="false">obs-inngest-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Free 50k executions/mo; Pro $99/mo includes 1M executions, then $50 per additional million ($0.40/1k runs on Pro beyond included). Modeled at Pro (1M included). — source: https://www.inngest.com/pricing (confidence 0.85)</description>
+    </item>
+    <item>
       <title>Hume — per 1k char pricing (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/hume/</link>
       <guid isPermaLink="false">obs-hume-2026-12-06</guid>
@@ -223,6 +279,13 @@
       <guid isPermaLink="false">obs-google-stt-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: $0.016/min standard (Chirp included in V2 at that rate). First 60 min/mo free; volume discounts via sales. Modeled at the standard rate. — source: https://cloud.google.com/speech-to-text/pricing (confidence 0.8)</description>
+    </item>
+    <item>
+      <title>Flagsmith — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/flagsmith/</link>
+      <guid isPermaLink="false">obs-flagsmith-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (BSD-3); self-hosted, $0 software. Cloud billed by API calls (Scale-Up ~$250/mo for 5M requests + $50/extra member). Self-host modeled at $0. — source: https://www.flagsmith.com/pricing (confidence 0.85)</description>
     </item>
     <item>
       <title>ElevenLabs — per 1k char pricing (2026-12-06)</title>
@@ -286,6 +349,13 @@
       <guid isPermaLink="false">obs-cartesia-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: ~$0.038 per 1,000 characters (Sonic). Credit-based, shared across STT/TTS; realtime streaming included. — source: https://cartesia.ai/pricing (confidence 0.75)</description>
+    </item>
+    <item>
+      <title>BullMQ — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/bullmq/</link>
+      <guid isPermaLink="false">obs-bullmq-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (MIT); $0 software. You run your own Redis (the only cost). A paid BullMQ Pro add-on exists for advanced features. Self-host modeled at $0. — source: https://github.com/taskforcesh/bullmq/blob/master/LICENSE.md (confidence 0.9)</description>
     </item>
     <item>
       <title>Azure AI Content Safety — per 1k records pricing (2026-12-06)</title>
@@ -496,76 +566,6 @@
       <guid isPermaLink="false">obs-serper-2026-11-02</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>new: ~$1/1k (lowest cost); 2.5k free — source: https://serper.dev (confidence 0.6)</description>
-    </item>
-    <item>
-      <title>SerpApi — search rate (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/serpapi/</link>
-      <guid isPermaLink="false">obs-serpapi-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: $15/1k; 250 free; $25/mo 1k — source: https://serpapi.com/pricing (confidence 0.8)</description>
-    </item>
-    <item>
-      <title>Sentry — tier price (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/sentry/</link>
-      <guid isPermaLink="false">obs-sentry-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: Team $29/mo, 50k errors — source: https://sentry.io/pricing/ (confidence 0.85)</description>
-    </item>
-    <item>
-      <title>Twilio SendGrid — base price (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/sendgrid/</link>
-      <guid isPermaLink="false">obs-sendgrid-essentials-base-2026-10-14</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: 19.95 — source: https://sendgrid.com/en-us/pricing (confidence 1)</description>
-    </item>
-    <item>
-      <title>Twilio SendGrid — base price (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/sendgrid/</link>
-      <guid isPermaLink="false">obs-sendgrid-essentials-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>unchanged: 19.95 — source: https://www.twilio.com/en-us/products/email-api/pricing (confidence 0.8)</description>
-    </item>
-    <item>
-      <title>ScrapingBee — pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/scrapingbee/</link>
-      <guid isPermaLink="false">obs-scrapingbee-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: Hobby $19/mo 75k credits; free 1k — source: https://www.scrapingbee.com/#pricing (confidence 0.75)</description>
-    </item>
-    <item>
-      <title>Amazon S3 — storage and egress (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/amazon-s3/</link>
-      <guid isPermaLink="false">obs-s3-standard-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: storage $0.023/GB-mo, egress $0.09/GB — source: https://aws.amazon.com/s3/pricing/ (confidence 0.75)</description>
-    </item>
-    <item>
-      <title>Rollbar — tier price (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/rollbar/</link>
-      <guid isPermaLink="false">obs-rollbar-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: Essentials $9/mo @10k occ; ~$35 @50k (estimate) — source: https://rollbar.com/pricing/ (confidence 0.5)</description>
-    </item>
-    <item>
-      <title>Resend — base price (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/resend/</link>
-      <guid isPermaLink="false">obs-resend-scale-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: 650 — source: https://resend.com/pricing (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Resend — base price (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/resend/</link>
-      <guid isPermaLink="false">obs-resend-pro-base-2026-10-14</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: 20 — source: https://resend.com/pricing (confidence 1)</description>
-    </item>
-    <item>
-      <title>Resend — base price (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/resend/</link>
-      <guid isPermaLink="false">obs-resend-pro-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>unchanged: 20 — source: https://resend.com/pricing (confidence 0.9)</description>
     </item>
   </channel>
 </rss>
