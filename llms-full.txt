@@ -2,7 +2,7 @@
 
 > The reference coding agents consult to pick a vendor, library or service. Per-use-case scores (0–100) from verified, cited pricing, agent-friction and health. Rank is never for sale; internet sentiment is unverified and never affects rank.
 
-Generated 2026-12-06 19:56 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
+Generated 2026-12-06 20:03 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
 Remote MCP server: https://mcp.vendorindex.dev (POST /mcp).
 
 ## Headless browsers for agents  (/category/agent-browsers/)
@@ -32,9 +32,13 @@ Primary use case: Production gateway (routing, fallback, caching). Cost metric: 
 ## Authentication  (/category/auth/)
 Primary use case: App user authentication. Cost metric: mau.
 - Better Auth (better-auth): score 78.5, $0 @ 1k mau/mo, free tier: yes, verified 2026-11-30
-- Supabase (supabase): score 78.01, $0 @ 1k mau/mo, free tier: yes, verified 2026-11-30
+- Supabase (supabase): score 78.47, $0 @ 1k mau/mo, free tier: yes, verified 2026-11-30
+- Clerk (clerk): score 74.36, $0 @ 1k mau/mo, free tier: yes, verified 2026-11-30
 - WorkOS (workos): score 74, $0 @ 1k mau/mo, free tier: yes, verified 2026-11-30
-- Clerk (clerk): score 55.5, $0 @ 1k mau/mo, free tier: yes, verified 2026-11-30
+- SuperTokens (supertokens): score 61.83, $0 @ 1k mau/mo, free tier: yes, verified 2026-12-06
+- Kinde (kinde): score 58.59, $0 @ 1k mau/mo, free tier: yes, verified 2026-12-06
+- Descope (descope): score 55.19, $0 @ 1k mau/mo, free tier: yes, verified 2026-12-06
+- Stytch (stytch): score 38.83, $0 @ 1k mau/mo, free tier: yes, verified 2026-12-06
 - Auth0 (auth0): score n/a, $0 @ 1k mau/mo, free tier: yes, verified 2026-11-30
 
 ## Code sandboxes & agent runtimes  (/category/code-sandboxes/)
@@ -140,11 +144,14 @@ Primary use case: Production tracing & debugging. Cost metric: traces.
 
 ## Object storage  (/category/object-storage/)
 Primary use case: App file & asset storage. Cost metric: storage_gb.
-- Cloudflare R2 (cloudflare-r2): score 76.86, $1.35 @ 100 storage_gb/mo, free tier: yes, verified 2026-11-30
-- Tigris (tigris): score 74.3, $2 @ 100 storage_gb/mo, free tier: yes, verified 2026-11-30
-- Backblaze B2 (backblaze-b2): score 71.75, $0.63 @ 100 storage_gb/mo, free tier: yes, verified 2026-11-30
+- Cloudflare R2 (cloudflare-r2): score 75.64, $1.35 @ 100 storage_gb/mo, free tier: yes, verified 2026-11-30
+- Tigris (tigris): score 73.15, $2 @ 100 storage_gb/mo, free tier: yes, verified 2026-11-30
+- Backblaze B2 (backblaze-b2): score 70.43, $0.63 @ 100 storage_gb/mo, free tier: yes, verified 2026-11-30
+- MinIO (minio): score 64.5, $0 @ 100 storage_gb/mo, free tier: yes, verified 2026-12-06
+- Storj (storj): score 63.31, $0.70 @ 100 storage_gb/mo, free tier: yes, verified 2026-12-06
+- Wasabi (wasabi): score 61.46, $0.80 @ 100 storage_gb/mo, free tier: yes, verified 2026-12-06
 - Amazon S3 (amazon-s3): score 48.75, $2.30 @ 100 storage_gb/mo, free tier: yes, verified 2026-11-30
-- Vercel Blob (vercel-blob): score 46.49, $2.28 @ 100 storage_gb/mo, free tier: yes, verified 2026-11-30
+- Vercel Blob (vercel-blob): score 46.06, $2.28 @ 100 storage_gb/mo, free tier: yes, verified 2026-11-30
 
 ## Observability (APM & logs)  (/category/observability/)
 Primary use case: App observability (logs + metrics). Cost metric: ingest_gb.
@@ -156,10 +163,13 @@ Primary use case: App observability (logs + metrics). Cost metric: ingest_gb.
 
 ## Payments  (/category/payments/)
 Primary use case: SaaS subscription billing. Cost metric: transactions.
-- Stripe (stripe): score 75, $880 @ Small ($20 avg × 1k), free tier: yes, verified 2026-11-30
+- Square (square): score 71.42, $880 @ Small ($20 avg × 1k), free tier: yes, verified 2026-12-06
+- Stripe (stripe): score 70.92, $880 @ Small ($20 avg × 1k), free tier: yes, verified 2026-11-30
+- Adyen (adyen): score 68.75, $650 @ Small ($20 avg × 1k), free tier: yes, verified 2026-12-06
 - Polar (polar): score 51.75, $1500 @ Small ($20 avg × 1k), free tier: yes, verified 2026-11-30
 - Paddle (paddle): score 48.75, $1500 @ Small ($20 avg × 1k), free tier: yes, verified 2026-11-30
 - Lemon Squeezy (lemon-squeezy): score 47.25, $1500 @ Small ($20 avg × 1k), free tier: yes, verified 2026-11-30
+- Checkout.com (checkout-com): score n/a, — @ Small ($20 avg × 1k), free tier: no, verified 2026-12-06
 
 ## Postgres hosting  (/category/postgres-hosting/)
 Primary use case: Small production database. Cost metric: storage_gb.
@@ -202,11 +212,15 @@ Primary use case: Transactional email. Cost metric: emails.
 
 ## Vector databases  (/category/vector-databases/)
 Primary use case: RAG / embeddings store. Cost metric: storage_gb.
-- Chroma (chroma): score 79, $1.65 @ Starter prod (~5 GB, 1M queries/mo), free tier: yes, verified 2026-11-30
-- Qdrant (qdrant): score 68.16, $25 @ Starter prod (~5 GB, 1M queries/mo), free tier: no, verified 2026-11-30
-- turbopuffer (turbopuffer): score 66.1, $17.65 @ Starter prod (~5 GB, 1M queries/mo), free tier: no, verified 2026-11-30
-- Weaviate (weaviate): score 60.42, $45.60 @ Starter prod (~5 GB, 1M queries/mo), free tier: no, verified 2026-11-30
-- Pinecone (pinecone): score 53, $51.65 @ Starter prod (~5 GB, 1M queries/mo), free tier: no, verified 2026-11-30
+- Zilliz Cloud (zilliz): score 78.43, $0.20 @ Starter prod (~5 GB, 1M queries/mo), free tier: yes, verified 2026-12-06
+- Chroma (chroma): score 78.42, $1.65 @ Starter prod (~5 GB, 1M queries/mo), free tier: yes, verified 2026-11-30
+- pgvector (pgvector): score 77, $0 @ Starter prod (~5 GB, 1M queries/mo), free tier: yes, verified 2026-12-06
+- LanceDB (lancedb): score 76, $0 @ Starter prod (~5 GB, 1M queries/mo), free tier: yes, verified 2026-12-06
+- Qdrant (qdrant): score 68.73, $25 @ Starter prod (~5 GB, 1M queries/mo), free tier: no, verified 2026-11-30
+- turbopuffer (turbopuffer): score 66.31, $17.65 @ Starter prod (~5 GB, 1M queries/mo), free tier: no, verified 2026-11-30
+- Weaviate (weaviate): score 62, $45.60 @ Starter prod (~5 GB, 1M queries/mo), free tier: no, verified 2026-11-30
+- Pinecone (pinecone): score 54.88, $51.65 @ Starter prod (~5 GB, 1M queries/mo), free tier: no, verified 2026-11-30
+- MongoDB Atlas Vector Search (mongodb-atlas-vector): score 53.25, $57 @ Starter prod (~5 GB, 1M queries/mo), free tier: no, verified 2026-12-06
 
 ## Speech-to-text APIs  (/category/voice-stt/)
 Primary use case: Realtime transcription (voice agents, captions). Cost metric: audio_minutes.

@@ -1,0 +1,112 @@
+{
+  "as_of": "2026-12-06T20:03:38.404Z",
+  "url": "https://vendorindex.dev/vendor/adyen/",
+  "vendor": {
+    "id": "adyen",
+    "name": "Adyen",
+    "type": "saas",
+    "categories": [
+      "payments"
+    ],
+    "compliance": [
+      "soc2",
+      "pci",
+      "gdpr"
+    ]
+  },
+  "agent_friction": 45,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "Adyen",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/Adyen/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "@adyen/api-library",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/@adyen/api-library",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "adyen-interchange",
+      "name": "Interchange++ (all-in estimate)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {},
+      "overages": [],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 68.75,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.25,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 100,
+        "weight": 0.2,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.2,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 45,
+        "weight": 0.15,
+        "evidence": [
+          "https://docs.adyen.com"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 70,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 10000,
+      "monthly": 1300
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 0,
+    "last_release_at": "2026-11-18",
+    "status_page": "https://status.adyen.com",
+    "sources": [
+      "https://pypi.org/project/Adyen/",
+      "https://status.adyen.com"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": {
+    "sentiment_index": 40,
+    "divergence": "none"
+  }
+}

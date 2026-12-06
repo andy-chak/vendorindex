@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06T19:56:44.808Z",
+  "as_of": "2026-12-06T20:03:38.404Z",
   "url": "https://vendorindex.dev/vendor/cloudflare-r2/",
   "vendor": {
     "id": "cloudflare-r2",
@@ -73,7 +73,7 @@
     }
   ],
   "score": {
-    "total": 76.86,
+    "total": 75.64,
     "dimensions": [
       {
         "dimension": "fit",
@@ -83,7 +83,7 @@
       },
       {
         "dimension": "cost",
-        "value": 91.79,
+        "value": 85.72,
         "weight": 0.2,
         "evidence": []
       },

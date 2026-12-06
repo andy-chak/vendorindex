@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06T19:56:44.808Z",
+  "as_of": "2026-12-06T20:03:38.404Z",
   "url": "https://vendorindex.dev/vendor/clerk/",
   "vendor": {
     "id": "clerk",
@@ -113,7 +113,7 @@
     }
   ],
   "score": {
-    "total": 55.5,
+    "total": 74.36,
     "dimensions": [
       {
         "dimension": "fit",
@@ -123,7 +123,7 @@
       },
       {
         "dimension": "cost",
-        "value": 0,
+        "value": 94.31,
         "weight": 0.2,
         "evidence": []
       },

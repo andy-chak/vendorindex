@@ -1,0 +1,118 @@
+{
+  "as_of": "2026-12-06T20:03:38.404Z",
+  "url": "https://vendorindex.dev/vendor/wasabi/",
+  "vendor": {
+    "id": "wasabi",
+    "name": "Wasabi",
+    "type": "saas",
+    "categories": [
+      "object-storage"
+    ],
+    "compliance": [
+      "soc2",
+      "hipaa",
+      "gdpr"
+    ]
+  },
+  "agent_friction": 70,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "boto3",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/boto3/",
+      "official": false
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "wasabi-payg",
+      "name": "Pay-as-you-go",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {
+        "egress_gb": 1000000000
+      },
+      "overages": [
+        {
+          "metric": "storage_gb",
+          "unit_size": 1,
+          "per_unit": 0.00799
+        }
+      ],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 61.46,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 50,
+        "weight": 0.25,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 92.32,
+        "weight": 0.2,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.2,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 70,
+        "weight": 0.15,
+        "evidence": [
+          "https://docs.wasabi.com"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 100,
+      "monthly": 0.8
+    },
+    {
+      "volume": 1000,
+      "monthly": 7.99
+    },
+    {
+      "volume": 10000,
+      "monthly": 79.9
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 0,
+    "last_release_at": null,
+    "status_page": "https://status.wasabi.com",
+    "sources": [
+      "https://wasabi.com/pricing",
+      "https://status.wasabi.com"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}

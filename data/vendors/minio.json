@@ -1,0 +1,116 @@
+{
+  "as_of": "2026-12-06T20:03:38.404Z",
+  "url": "https://vendorindex.dev/vendor/minio/",
+  "vendor": {
+    "id": "minio",
+    "name": "MinIO",
+    "type": "open_source",
+    "categories": [
+      "object-storage"
+    ],
+    "compliance": []
+  },
+  "agent_friction": 90,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "minio",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/minio/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "minio",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/minio",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "minio-selfhost",
+      "name": "Self-hosted (open source)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {
+        "storage_gb": 1000000000,
+        "egress_gb": 1000000000
+      },
+      "overages": [],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 64.5,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 50,
+        "weight": 0.25,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 100,
+        "weight": 0.2,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.2,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 90,
+        "weight": 0.15,
+        "evidence": [
+          "https://min.io/docs/minio/linux/index.html"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 85,
+        "weight": 0.1,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 100,
+      "monthly": 0
+    },
+    {
+      "volume": 1000,
+      "monthly": 0
+    },
+    {
+      "volume": 10000,
+      "monthly": 0
+    }
+  ],
+  "health": {
+    "score": 85,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 7.2,
+    "last_release_at": "2025-11-27",
+    "status_page": null,
+    "sources": [
+      "https://pypi.org/project/minio/",
+      "https://github.com/minio/minio/releases"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}

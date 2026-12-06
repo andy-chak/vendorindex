@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06T19:56:44.808Z",
+  "as_of": "2026-12-06T20:03:38.404Z",
   "url": "https://vendorindex.dev/vendor/turbopuffer/",
   "vendor": {
     "id": "turbopuffer",
@@ -48,7 +48,7 @@
     }
   ],
   "score": {
-    "total": 66.1,
+    "total": 66.31,
     "dimensions": [
       {
         "dimension": "fit",
@@ -58,7 +58,7 @@
       },
       {
         "dimension": "cost",
-        "value": 68,
+        "value": 69.04,
         "weight": 0.2,
         "evidence": []
       },

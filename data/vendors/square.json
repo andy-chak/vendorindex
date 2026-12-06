@@ -1,0 +1,109 @@
+{
+  "as_of": "2026-12-06T20:03:38.404Z",
+  "url": "https://vendorindex.dev/vendor/square/",
+  "vendor": {
+    "id": "square",
+    "name": "Square",
+    "type": "saas",
+    "categories": [
+      "payments"
+    ],
+    "compliance": [
+      "soc2",
+      "pci",
+      "gdpr"
+    ]
+  },
+  "agent_friction": 80,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "squareup",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/squareup/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "square",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/square",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "square-online",
+      "name": "Online (card-not-present)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {},
+      "overages": [],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 71.42,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.25,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 79.62,
+        "weight": 0.2,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.2,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 80,
+        "weight": 0.15,
+        "evidence": [
+          "https://developer.squareup.com/docs"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 85,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 10000,
+      "monthly": 3000
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 0,
+    "last_release_at": null,
+    "status_page": "https://www.issquareup.com",
+    "sources": [
+      "https://pypi.org/project/squareup/",
+      "https://www.issquareup.com"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}

@@ -1,0 +1,117 @@
+{
+  "as_of": "2026-12-06T20:03:38.404Z",
+  "url": "https://vendorindex.dev/vendor/supertokens/",
+  "vendor": {
+    "id": "supertokens",
+    "name": "SuperTokens",
+    "type": "open_source",
+    "categories": [
+      "auth"
+    ],
+    "compliance": [
+      "soc2"
+    ]
+  },
+  "agent_friction": 90,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "supertokens-python",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/supertokens-python/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "supertokens-node",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/supertokens-node",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "supertokens-selfhost",
+      "name": "Self-hosted (open source)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {
+        "mau": 1000000000
+      },
+      "overages": [],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 61.83,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 33.33,
+        "weight": 0.25,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 100,
+        "weight": 0.2,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.2,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 90,
+        "weight": 0.15,
+        "evidence": [
+          "https://supertokens.com/docs"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 1000,
+      "monthly": 0
+    },
+    {
+      "volume": 10000,
+      "monthly": 0
+    },
+    {
+      "volume": 100000,
+      "monthly": 0
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": -1.9,
+    "last_release_at": "2026-10-21",
+    "status_page": null,
+    "sources": [
+      "https://pypi.org/project/supertokens-python/",
+      "https://github.com/supertokens/supertokens-core/releases"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}

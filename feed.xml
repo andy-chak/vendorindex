@@ -8,11 +8,25 @@
     <language>en</language>
     <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
+      <title>Zilliz Cloud — per gb storage (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/zilliz/</link>
+      <guid isPermaLink="false">obs-zilliz-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Storage $0.04/GB-month (cut 87% from $0.30 in Jan 2026); compute billed separately. Free serverless tier; dedicated clusters from higher. Modeled on storage only — compute extra (flagged). — source: https://zilliz.com/pricing (confidence 0.6)</description>
+    </item>
+    <item>
       <title>Whisper (self-hosted) — license cost (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/whisper/</link>
       <guid isPermaLink="false">obs-whisper-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: Open-source (MIT) model + code; self-hosted, $0 software. Compute (GPU for realtime) is the user's. Faster forks (faster-whisper, whisper.cpp) reduce that compute cost. — source: https://github.com/openai/whisper/blob/main/LICENSE (confidence 0.95)</description>
+    </item>
+    <item>
+      <title>Wasabi — per gb storage (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/wasabi/</link>
+      <guid isPermaLink="false">obs-wasabi-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: $7.99/TB-month ($0.00799/GB), effective 1 Jul 2026, all regions. No egress or API fees (fair-use egress capped at 1x stored data). 90-day minimum duration; 1 TB minimum billable. — source: https://wasabi.com/pricing (confidence 0.9)</description>
     </item>
     <item>
       <title>Vercel AI Gateway — platform fee (2026-12-06)</title>
@@ -27,6 +41,34 @@
       <guid isPermaLink="false">obs-vapi-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: $0.05/min platform fee; model providers billed at cost or $0 with BYO keys. All-in (STT+LLM+TTS) typically $0.082-0.129/min. Modeled at the platform fee only. — source: https://vapi.ai/pricing (confidence 0.85)</description>
+    </item>
+    <item>
+      <title>SuperTokens — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/supertokens/</link>
+      <guid isPermaLink="false">obs-supertokens-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (Apache-2.0); self-hosted features free at any scale, $0 software. Managed cloud free to 5,000 MAU then ~$0.02/MAU; MFA add-on $0.01/MAU ($100/mo min). — source: https://supertokens.com/pricing (confidence 0.85)</description>
+    </item>
+    <item>
+      <title>Stytch — per mau pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/stytch/</link>
+      <guid isPermaLink="false">obs-stytch-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Free to 10,000 MAU; ~$0.20/MAU on the base consumer plan thereafter. B2B/orgs and fraud/device products are priced separately. — source: https://stytch.com/pricing (confidence 0.7)</description>
+    </item>
+    <item>
+      <title>Storj — per gb pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/storj/</link>
+      <guid isPermaLink="false">obs-storj-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: $7/TB storage ($0.007/GB) + $7/TB egress ($0.007/GB); no API fees. $5/month minimum, 30-day minimum duration, 50 KB minimum billable object. — source: https://www.storj.io/pricing (confidence 0.85)</description>
+    </item>
+    <item>
+      <title>Square — transaction fee (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/square/</link>
+      <guid isPermaLink="false">obs-square-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: 2.9% + 30¢ online (card-not-present); 2.6% + 10¢ card-present (in-person). No monthly fee on the standard plan. Modeled at the online rate. — source: https://squareup.com/us/en/payments/our-fees (confidence 0.9)</description>
     </item>
     <item>
       <title>Retell AI — per minute pricing (2026-12-06)</title>
@@ -57,6 +99,13 @@
       <description>new: Open-source (BSD) framework; self-host for $0 software. Pipecat Cloud (Daily) GA Jan 2026 at ~$0.01-0.03 per agent-minute (+ PSTN ~$0.018/min). STT/LLM/TTS are BYO. — source: https://www.daily.co/products/pipecat-cloud/ (confidence 0.8)</description>
     </item>
     <item>
+      <title>pgvector — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/pgvector/</link>
+      <guid isPermaLink="false">obs-pgvector-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source Postgres extension (PostgreSQL License); $0 software. Runs inside any Postgres you already pay for — no separate vector-DB cost. Managed-Postgres hosts bundle it at no extra charge. — source: https://github.com/pgvector/pgvector/blob/master/LICENSE (confidence 0.95)</description>
+    </item>
+    <item>
       <title>OpenAI TTS — per 1k char pricing (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/openai-tts/</link>
       <guid isPermaLink="false">obs-openai-tts-2026-12-06</guid>
@@ -85,11 +134,25 @@
       <description>new: Open-source (Apache-2.0, Nvidia); self-hosted, $0 software. Rails defined in Colang; runs against your own models. — source: https://github.com/NVIDIA/NeMo-Guardrails/blob/main/LICENSE.md (confidence 0.9)</description>
     </item>
     <item>
+      <title>MongoDB Atlas Vector Search — cluster pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/mongodb-atlas-vector/</link>
+      <guid isPermaLink="false">obs-mongodb-atlas-vector-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Vector search is included in Atlas clusters; a small dedicated M10 cluster is ~$57/month. Usage scales from ~$5,000 to $70,000/year by workload. Modeled at an M10 small cluster. — source: https://www.mongodb.com/pricing (confidence 0.6)</description>
+    </item>
+    <item>
       <title>Mistral Large 4 — token pricing (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/mistral-large-4/</link>
       <guid isPermaLink="false">obs-mistral-large-4-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: Mistral Large 4 ~$0.70/1M input, ~$2.10/1M output on La Plateforme. — source: https://mistral.ai/pricing (confidence 0.75)</description>
+    </item>
+    <item>
+      <title>MinIO — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/minio/</link>
+      <guid isPermaLink="false">obs-minio-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (AGPL-3.0); self-hosted, $0 software. Storage/compute are the user's. A commercial license + enterprise support (SUBNET) are priced separately. — source: https://github.com/minio/minio/blob/master/LICENSE (confidence 0.9)</description>
     </item>
     <item>
       <title>LiveKit — platform fee (2026-12-06)</title>
@@ -106,11 +169,25 @@
       <description>new: Open-source (MIT) proxy; self-hosted, $0 software. No token markup (BYO provider keys pass through at cost). Managed Enterprise tier is custom-priced. You pay your own infra + model spend. — source: https://www.litellm.ai/pricing (confidence 0.9)</description>
     </item>
     <item>
+      <title>LanceDB — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/lancedb/</link>
+      <guid isPermaLink="false">obs-lancedb-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source Lance engine (Apache-2.0); $0 self-host (in-process or on object storage). LanceDB Cloud/Enterprise is contact-sales (AWS Marketplace annual commit ~$60k the only public figure). — source: https://lancedb.com/pricing (confidence 0.85)</description>
+    </item>
+    <item>
       <title>Lakera — pricing (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/lakera/</link>
       <guid isPermaLink="false">obs-lakera-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: Community tier free (up to 10,000 requests/mo, 8k-token max prompt). Pro and Enterprise are quote-only (list price not published). Now Check Point AI Guardrails. — source: https://www.lakera.ai/pricing (confidence 0.8)</description>
+    </item>
+    <item>
+      <title>Kinde — per mau pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/kinde/</link>
+      <guid isPermaLink="false">obs-kinde-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Free to ~10,500 MAU; Pro ~$0.0175/MAU thereafter — among the cheapest at scale. Billing + feature-flags included. — source: https://kinde.com/pricing (confidence 0.7)</description>
     </item>
     <item>
       <title>Kimi K3.1 Pro — token pricing (2026-12-06)</title>
@@ -155,6 +232,13 @@
       <description>new: $0.08 per 1,000 characters for Eleven v4 / v3 / Multilingual v2; $0.04/1k for v4 Turbo / Flash. Credit-based plans; API pay-as-you-go. Modeled at the v4 standard rate. — source: https://elevenlabs.io/pricing/api (confidence 0.85)</description>
     </item>
     <item>
+      <title>Descope — per mau pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/descope/</link>
+      <guid isPermaLink="false">obs-descope-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Free to ~7,500 MAU; ~$0.05/MAU thereafter. Visual flow builder; SSO/MFA/passkeys included. — source: https://www.descope.com/pricing (confidence 0.7)</description>
+    </item>
+    <item>
       <title>DeepSeek V4 — token pricing (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/deepseek-v4/</link>
       <guid isPermaLink="false">obs-deepseek-v4-2026-12-06</guid>
@@ -190,6 +274,13 @@
       <description>new: $2/1M input, $10/1M output (standard). Cache reads ~$0.20/1M; Batch halves both. — source: https://claude.com/pricing (confidence 0.85)</description>
     </item>
     <item>
+      <title>Checkout.com — transaction fee (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/checkout-com/</link>
+      <guid isPermaLink="false">obs-checkout-com-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Tailored flat-rate or Interchange++ contracts; no public numeric card-transaction rate (contact sales). No setup or account-maintenance fees. — source: https://www.checkout.com/pricing (confidence 0.8)</description>
+    </item>
+    <item>
       <title>Cartesia — per 1k char pricing (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/cartesia/</link>
       <guid isPermaLink="false">obs-cartesia-2026-12-06</guid>
@@ -209,6 +300,13 @@
       <guid isPermaLink="false">obs-assemblyai-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: Universal-2 async $0.15/hr ($0.0025/min); STT-3.7 $0.21/hr; streaming realtime $0.30/hr ($0.005/min); voice-agent realtime $0.45/hr. Modeled at Universal-2 async. — source: https://www.assemblyai.com/pricing (confidence 0.9)</description>
+    </item>
+    <item>
+      <title>Adyen — transaction fee (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/adyen/</link>
+      <guid isPermaLink="false">obs-adyen-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Interchange++: $0.13 processing fee + 0.60% markup over interchange for Visa/Mastercard. Effective all-in rate varies by card mix (~2.1-2.6% typical). Modeled at ~2.6% + $0.13 all-in estimate (flagged). — source: https://www.adyen.com/pricing (confidence 0.6)</description>
     </item>
     <item>
       <title>Zep — monthly pricing (2026-11-30)</title>
@@ -468,104 +566,6 @@
       <guid isPermaLink="false">obs-resend-pro-2026-11-01</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>unchanged: 20 — source: https://resend.com/pricing (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Resend — base price (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/resend/</link>
-      <guid isPermaLink="false">obs-resend-free-base-2026-10-14</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: 0 — source: https://resend.com/pricing (confidence 1)</description>
-    </item>
-    <item>
-      <title>Resend — base price (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/resend/</link>
-      <guid isPermaLink="false">obs-resend-free-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>unchanged: 0 — source: https://resend.com/pricing (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Replicate — per image pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/replicate/</link>
-      <guid isPermaLink="false">obs-replicate-2026-11-04</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: Per-run output/compute pricing across thousands of models; often a higher markup than fal for the same open model (Ideogram v3 ~$0.09 vs ~$0.03 on fal). Modeled at a representative flagship run ~$0.04. — source: https://replicate.com/pricing (confidence 0.65)</description>
-    </item>
-    <item>
-      <title>Render — pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/render/</link>
-      <guid isPermaLink="false">obs-render-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: Starter $7/mo (0.5CPU/512MB); 5GB free then $0.15/GB — source: https://render.com/pricing (confidence 0.7)</description>
-    </item>
-    <item>
-      <title>Reducto — per page pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/reducto/</link>
-      <guid isPermaLink="false">obs-reducto-2026-11-03</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: Standard plan: Parse (r-1) $10 per 1,000 pages = $0.01/page; Extract $20 per 1,000 pages = $0.02/page. Includes $150 in free usage. Growth/Enterprise custom. — source: https://reducto.ai/pricing (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Recraft — per image pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/recraft/</link>
-      <guid isPermaLink="false">obs-recraft-2026-11-04</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: API ~$0.035 per raster image, ~$0.08 per vector (SVG) image. Modeled at the raster tier. — source: https://www.recraft.ai/docs (confidence 0.75)</description>
-    </item>
-    <item>
-      <title>Amazon RDS for Postgres — instance and storage (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/amazon-rds/</link>
-      <guid isPermaLink="false">obs-rds-micro-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: db.t4g.micro ~$11.68/mo + gp3 storage $0.115/GB-mo — source: https://aws.amazon.com/rds/postgresql/pricing/ (confidence 0.65)</description>
-    </item>
-    <item>
-      <title>Railway — base and storage (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/railway/</link>
-      <guid isPermaLink="false">obs-railway-hobby-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: Hobby $5/mo ($5 credit); storage $0.15/GB-mo — source: https://railway.com/pricing (confidence 0.65)</description>
-    </item>
-    <item>
-      <title>Cloudflare R2 — storage and egress (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/cloudflare-r2/</link>
-      <guid isPermaLink="false">obs-r2-standard-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: storage $0.015/GB-mo, egress $0 — source: https://developers.cloudflare.com/r2/pricing/ (confidence 0.75)</description>
-    </item>
-    <item>
-      <title>Qdrant — pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/qdrant/</link>
-      <guid isPermaLink="false">obs-qdrant-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: resource-based (RAM/vCPU); small-cluster estimate ~$25/mo — source: https://qdrant.tech/pricing/ (confidence 0.5)</description>
-    </item>
-    <item>
-      <title>PyMuPDF — license cost (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/pymupdf/</link>
-      <guid isPermaLink="false">obs-pymupdf-2026-11-03</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: Open-source (AGPL-3.0 or Artifex commercial license); self-hosted, $0 software cost. Compute borne by the user. — source: https://artifex.com/licensing/ (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Postmark — base price (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/postmark/</link>
-      <guid isPermaLink="false">obs-postmark-platform-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: 18 — source: https://postmarkapp.com/pricing (confidence 0.85)</description>
-    </item>
-    <item>
-      <title>Postmark — base price (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/postmark/</link>
-      <guid isPermaLink="false">obs-postmark-basic-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>unchanged: 15 — source: https://postmarkapp.com/pricing (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Polar — transaction fee (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/polar/</link>
-      <guid isPermaLink="false">obs-polar-standard-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>hike: 5% + $0.50 — source: https://polar.sh/pricing (confidence 0.85)</description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06T19:56:44.808Z",
+  "as_of": "2026-12-06T20:03:38.404Z",
   "url": "https://vendorindex.dev/vendor/supabase/",
   "vendor": {
     "id": "supabase",
@@ -126,7 +126,7 @@
     }
   ],
   "score": {
-    "total": 78.01,
+    "total": 78.47,
     "dimensions": [
       {
         "dimension": "fit",
@@ -136,7 +136,7 @@
       },
       {
         "dimension": "cost",
-        "value": 97.56,
+        "value": 99.86,
         "weight": 0.2,
         "evidence": []
       },

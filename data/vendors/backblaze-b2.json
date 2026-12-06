@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06T19:56:44.808Z",
+  "as_of": "2026-12-06T20:03:38.404Z",
   "url": "https://vendorindex.dev/vendor/backblaze-b2/",
   "vendor": {
     "id": "backblaze-b2",
@@ -74,7 +74,7 @@
     }
   ],
   "score": {
-    "total": 71.75,
+    "total": 70.43,
     "dimensions": [
       {
         "dimension": "fit",
@@ -84,7 +84,7 @@
       },
       {
         "dimension": "cost",
-        "value": 100,
+        "value": 93.38,
         "weight": 0.2,
         "evidence": []
       },

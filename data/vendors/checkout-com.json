@@ -1,0 +1,109 @@
+{
+  "as_of": "2026-12-06T20:03:38.404Z",
+  "url": "https://vendorindex.dev/vendor/checkout-com/",
+  "vendor": {
+    "id": "checkout-com",
+    "name": "Checkout.com",
+    "type": "saas",
+    "categories": [
+      "payments"
+    ],
+    "compliance": [
+      "soc2",
+      "pci",
+      "gdpr"
+    ]
+  },
+  "agent_friction": 45,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "checkout-sdk",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/checkout-sdk/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "checkout-sdk-node",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/checkout-sdk-node",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "checkout-com-custom",
+      "name": "Custom (contact sales)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {},
+      "overages": [],
+      "contact_sales": true
+    }
+  ],
+  "score": {
+    "total": null,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.25,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 0,
+        "weight": 0.2,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.2,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 45,
+        "weight": 0.15,
+        "evidence": [
+          "https://www.checkout.com/docs"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 70,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 10000,
+      "monthly": null
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 0,
+    "last_release_at": null,
+    "status_page": "https://status.checkout.com",
+    "sources": [
+      "https://pypi.org/project/checkout-sdk/",
+      "https://status.checkout.com"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}
