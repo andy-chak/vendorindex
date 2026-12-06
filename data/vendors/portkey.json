@@ -1,0 +1,120 @@
+{
+  "as_of": "2026-12-06T18:53:44.382Z",
+  "url": "https://vendorindex.dev/vendor/portkey/",
+  "vendor": {
+    "id": "portkey",
+    "name": "Portkey",
+    "type": "saas",
+    "categories": [
+      "ai-gateway-proxy"
+    ],
+    "compliance": [
+      "soc2",
+      "hipaa",
+      "gdpr"
+    ]
+  },
+  "agent_friction": 80,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "portkey-ai",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/portkey-ai/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "portkey-ai",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/portkey-ai",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "portkey-production",
+      "name": "Production (per-log platform fee)",
+      "base_price": 49,
+      "billing_period": "month",
+      "included_units": {
+        "requests": 100000
+      },
+      "overages": [
+        {
+          "metric": "requests",
+          "unit_size": 100000,
+          "per_unit": 9
+        }
+      ],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 74.4,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.35,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 0,
+        "weight": 0.12,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.1,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 80,
+        "weight": 0.18,
+        "evidence": [
+          "https://portkey.ai/docs"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 1000000,
+      "monthly": 130
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 20.8,
+    "last_release_at": "2026-07-23",
+    "status_page": "https://status.portkey.ai",
+    "sources": [
+      "https://pypi.org/project/portkey-ai/",
+      "https://status.portkey.ai"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": {
+    "sentiment_index": 45,
+    "divergence": "none"
+  }
+}

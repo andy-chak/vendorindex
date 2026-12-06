@@ -1,0 +1,102 @@
+{
+  "as_of": "2026-12-06T18:53:44.382Z",
+  "url": "https://vendorindex.dev/vendor/vercel-ai-gateway/",
+  "vendor": {
+    "id": "vercel-ai-gateway",
+    "name": "Vercel AI Gateway",
+    "type": "saas",
+    "categories": [
+      "ai-gateway-proxy"
+    ],
+    "compliance": [
+      "soc2"
+    ]
+  },
+  "agent_friction": 90,
+  "sdks": [
+    {
+      "language": "typescript",
+      "package": "ai",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/ai",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "vercel-ai-gateway-byo",
+      "name": "BYO-key (no markup)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {
+        "requests": 1000000000
+      },
+      "overages": [],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 86.7,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.35,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 100,
+        "weight": 0.12,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.1,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 90,
+        "weight": 0.18,
+        "evidence": [
+          "https://vercel.com/docs/ai-gateway"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 85,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 1000000,
+      "monthly": 0
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 0,
+    "last_release_at": null,
+    "status_page": "https://www.vercel-status.com",
+    "sources": [
+      "https://vercel.com/docs/ai-gateway",
+      "https://www.vercel-status.com"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}

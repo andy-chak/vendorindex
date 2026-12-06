@@ -1,0 +1,119 @@
+{
+  "as_of": "2026-12-06T18:53:44.382Z",
+  "url": "https://vendorindex.dev/vendor/mistral-large-4/",
+  "vendor": {
+    "id": "mistral-large-4",
+    "name": "Mistral Large 4",
+    "type": "saas",
+    "categories": [
+      "llm-models"
+    ],
+    "compliance": [
+      "gdpr",
+      "soc2"
+    ]
+  },
+  "agent_friction": 80,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "mistralai",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/mistralai/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "@mistralai/mistralai",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/@mistralai/mistralai",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "mistral-large-4",
+      "name": "API (per-token)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {},
+      "overages": [
+        {
+          "metric": "input_mtok",
+          "unit_size": 1,
+          "per_unit": 0.7
+        },
+        {
+          "metric": "output_mtok",
+          "unit_size": 1,
+          "per_unit": 2.1
+        }
+      ],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 75.7,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 84,
+        "weight": 0.35,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 95.35,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 80,
+        "weight": 0.15,
+        "evidence": [
+          "https://docs.mistral.ai"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 10,
+      "monthly": 21
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 0,
+    "last_release_at": "2026-12-01",
+    "status_page": "https://status.mistral.ai",
+    "sources": [
+      "https://pypi.org/project/mistralai/",
+      "https://status.mistral.ai"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}

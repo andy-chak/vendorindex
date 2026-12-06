@@ -1,0 +1,293 @@
+{
+  "as_of": "2026-12-06T18:53:44.382Z",
+  "url": "https://vendorindex.dev/category/ai-gateway-proxy/",
+  "category": {
+    "id": "ai-gateway-proxy",
+    "name": "AI gateways (BYO-key proxies)",
+    "usage_metric": "requests"
+  },
+  "use_cases": [
+    {
+      "id": "production-gateway",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.35
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.12
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.1
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.18
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "litellm",
+          "total": 88.2,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gw-1m",
+              "name": "1M requests/mo (platform fee only)",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "vercel-ai-gateway",
+          "total": 86.7,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gw-1m",
+              "name": "1M requests/mo (platform fee only)",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "cloudflare-ai-gateway",
+          "total": 83.1,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gw-1m",
+              "name": "1M requests/mo (platform fee only)",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "portkey",
+          "total": 74.4,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 130
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gw-1m",
+              "name": "1M requests/mo (platform fee only)",
+              "monthly": 130
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "helicone",
+          "total": 64.8,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 20
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gw-1m",
+              "name": "1M requests/mo (platform fee only)",
+              "monthly": 20
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    },
+    {
+      "id": "governance-control",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.4
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.1
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.08
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.17
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "litellm",
+          "total": 90.3,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gw-1m",
+              "name": "1M requests/mo (platform fee only)",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "portkey",
+          "total": 78.6,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 130
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gw-1m",
+              "name": "1M requests/mo (platform fee only)",
+              "monthly": 130
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "vercel-ai-gateway",
+          "total": 68.8,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gw-1m",
+              "name": "1M requests/mo (platform fee only)",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "helicone",
+          "total": 64.81,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 20
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gw-1m",
+              "name": "1M requests/mo (platform fee only)",
+              "monthly": 20
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "cloudflare-ai-gateway",
+          "total": 45.4,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gw-1m",
+              "name": "1M requests/mo (platform fee only)",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    }
+  ]
+}

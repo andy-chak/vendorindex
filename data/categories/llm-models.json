@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06T18:35:19.512Z",
+  "as_of": "2026-12-06T18:53:44.382Z",
   "url": "https://vendorindex.dev/category/llm-models/",
   "category": {
     "id": "llm-models",
@@ -36,6 +36,60 @@
         }
       ],
       "ranking": [
+        {
+          "vendor": "claude-sonnet-5-5",
+          "total": 78.87,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10,
+              "monthly": 100
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "coding",
+              "name": "Coding (50M in / 10M out)",
+              "monthly": 200
+            },
+            {
+              "id": "bulk",
+              "name": "Bulk extract (100M in / 5M out)",
+              "monthly": 250
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "deepseek-v4",
+          "total": 77.05,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10,
+              "monthly": 39.6
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "coding",
+              "name": "Coding (50M in / 10M out)",
+              "monthly": 105.6
+            },
+            {
+              "id": "bulk",
+              "name": "Bulk extract (100M in / 5M out)",
+              "monthly": 151.8
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
         {
           "vendor": "claude-opus-5-5",
           "total": 76.89,
@@ -118,6 +172,33 @@
           "divergence": "none"
         },
         {
+          "vendor": "kimi-k3-1-pro",
+          "total": 76.32,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10,
+              "monthly": 100
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "coding",
+              "name": "Coding (50M in / 10M out)",
+              "monthly": 200
+            },
+            {
+              "id": "bulk",
+              "name": "Bulk extract (100M in / 5M out)",
+              "monthly": 250
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
           "vendor": "gemini-4-argon",
           "total": 75.84,
           "insufficient_data": false,
@@ -168,6 +249,60 @@
           ],
           "free_tier": true,
           "last_verified": "2026-11-30",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "mistral-large-4",
+          "total": 75.7,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10,
+              "monthly": 21
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "coding",
+              "name": "Coding (50M in / 10M out)",
+              "monthly": 56
+            },
+            {
+              "id": "bulk",
+              "name": "Bulk extract (100M in / 5M out)",
+              "monthly": 80.5
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "qwen4-max",
+          "total": 75.22,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10,
+              "monthly": 42.8
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "coding",
+              "name": "Coding (50M in / 10M out)",
+              "monthly": 114.3
+            },
+            {
+              "id": "bulk",
+              "name": "Bulk extract (100M in / 5M out)",
+              "monthly": 164.4
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
           "staleness": "fresh",
           "divergence": "none"
         },
@@ -307,6 +442,141 @@
           ],
           "free_tier": true,
           "last_verified": "2026-11-30",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "mistral-large-4",
+          "total": 78.6,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10,
+              "monthly": 21
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "coding",
+              "name": "Coding (50M in / 10M out)",
+              "monthly": 56
+            },
+            {
+              "id": "bulk",
+              "name": "Bulk extract (100M in / 5M out)",
+              "monthly": 80.5
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "deepseek-v4",
+          "total": 76.8,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10,
+              "monthly": 39.6
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "coding",
+              "name": "Coding (50M in / 10M out)",
+              "monthly": 105.6
+            },
+            {
+              "id": "bulk",
+              "name": "Bulk extract (100M in / 5M out)",
+              "monthly": 151.8
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "qwen4-max",
+          "total": 75.09,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10,
+              "monthly": 42.8
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "coding",
+              "name": "Coding (50M in / 10M out)",
+              "monthly": 114.3
+            },
+            {
+              "id": "bulk",
+              "name": "Bulk extract (100M in / 5M out)",
+              "monthly": 164.4
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "claude-sonnet-5-5",
+          "total": 74.82,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10,
+              "monthly": 100
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "coding",
+              "name": "Coding (50M in / 10M out)",
+              "monthly": 200
+            },
+            {
+              "id": "bulk",
+              "name": "Bulk extract (100M in / 5M out)",
+              "monthly": 250
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "kimi-k3-1-pro",
+          "total": 72.92,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10,
+              "monthly": 100
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "coding",
+              "name": "Coding (50M in / 10M out)",
+              "monthly": 200
+            },
+            {
+              "id": "bulk",
+              "name": "Bulk extract (100M in / 5M out)",
+              "monthly": 250
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
           "staleness": "fresh",
           "divergence": "none"
         },

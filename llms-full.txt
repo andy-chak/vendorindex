@@ -2,7 +2,7 @@
 
 > The reference coding agents consult to pick a vendor, library or service. Per-use-case scores (0–100) from verified, cited pricing, agent-friction and health. Rank is never for sale; internet sentiment is unverified and never affects rank.
 
-Generated 2026-12-06 18:35 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
+Generated 2026-12-06 18:53 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
 Remote MCP server: https://mcp.vendorindex.dev (POST /mcp).
 
 ## Headless browsers for agents  (/category/agent-browsers/)
@@ -20,6 +20,14 @@ Primary use case: Long-term cross-session memory. Cost metric: memory_ops.
 - Letta (letta): score 85, $0 @ 100k memory ops/mo, free tier: yes, verified 2026-11-30
 - LangMem (langmem): score 81.25, $0 @ 100k memory ops/mo, free tier: yes, verified 2026-11-30
 - Zep (zep): score 70, $125 @ 100k memory ops/mo, free tier: no, verified 2026-11-30
+
+## AI gateways (BYO-key proxies)  (/category/ai-gateway-proxy/)
+Primary use case: Production gateway (routing, fallback, caching). Cost metric: requests.
+- LiteLLM (litellm): score 88.2, $0 @ 1M requests/mo (platform fee only), free tier: yes, verified 2026-12-06
+- Vercel AI Gateway (vercel-ai-gateway): score 86.7, $0 @ 1M requests/mo (platform fee only), free tier: yes, verified 2026-12-06
+- Cloudflare AI Gateway (cloudflare-ai-gateway): score 83.1, $0 @ 1M requests/mo (platform fee only), free tier: yes, verified 2026-12-06
+- Portkey (portkey): score 74.4, $130 @ 1M requests/mo (platform fee only), free tier: no, verified 2026-12-06
+- Helicone (helicone): score 64.8, $20 @ 1M requests/mo (platform fee only), free tier: yes, verified 2026-12-06
 
 ## Authentication  (/category/auth/)
 Primary use case: App user authentication. Cost metric: mau.
@@ -101,11 +109,16 @@ Primary use case: Unified access (one API, many models). Cost metric: output_mto
 
 ## LLM model APIs  (/category/llm-models/)
 Primary use case: Agentic coding. Cost metric: output_mtok.
+- Claude Sonnet 5.5 (claude-sonnet-5-5): score 78.87, $200 @ Coding (50M in / 10M out), free tier: yes, verified 2026-12-06
+- DeepSeek V4 (deepseek-v4): score 77.05, $105.60 @ Coding (50M in / 10M out), free tier: yes, verified 2026-12-06
 - Claude Opus 5.5 (claude-opus-5-5): score 76.89, $400 @ Coding (50M in / 10M out), free tier: yes, verified 2026-11-30
 - Gemini 3.8 Flash (gemini-3-8-flash): score 76.56, $75 @ Coding (50M in / 10M out), free tier: yes, verified 2026-11-30
 - Claude Haiku 5.5 (claude-haiku-5-5): score 76.5, $10 @ Coding (50M in / 10M out), free tier: yes, verified 2026-11-30
+- Kimi K3.1 Pro (kimi-k3-1-pro): score 76.32, $200 @ Coding (50M in / 10M out), free tier: yes, verified 2026-12-06
 - Gemini 4 Argon (gemini-4-argon): score 75.84, $400 @ Coding (50M in / 10M out), free tier: yes, verified 2026-11-30
 - GPT-6 Luna (gpt-6-luna): score 75.8, $10 @ Coding (50M in / 10M out), free tier: yes, verified 2026-11-30
+- Mistral Large 4 (mistral-large-4): score 75.7, $56 @ Coding (50M in / 10M out), free tier: yes, verified 2026-12-06
+- Qwen4 Max (qwen4-max): score 75.22, $114.30 @ Coding (50M in / 10M out), free tier: yes, verified 2026-12-06
 - GPT-6 Astra (gpt-6-astra): score 67.1, $1000 @ Coding (50M in / 10M out), free tier: yes, verified 2026-11-30
 
 ## LLM observability & evals  (/category/llm-observability/)
@@ -113,7 +126,7 @@ Primary use case: Production tracing & debugging. Cost metric: traces.
 - Langfuse (langfuse): score 86, $0 @ 100k traces/mo, free tier: yes, verified 2026-11-30
 - Opik (opik): score 86, $0 @ 100k traces/mo, free tier: yes, verified 2026-11-30
 - Arize Phoenix (arize-phoenix): score 85, $0 @ 100k traces/mo, free tier: yes, verified 2026-11-30
-- Helicone (helicone): score 83, $0 @ 100k traces/mo, free tier: yes, verified 2026-11-30
+- Helicone (helicone): score 83, $0 @ 100k traces/mo, free tier: yes, verified 2026-12-06
 - LangSmith (langsmith): score 77.75, $84 @ 100k traces/mo, free tier: no, verified 2026-11-30
 - Braintrust (braintrust): score 66.5, $249 @ 100k traces/mo, free tier: no, verified 2026-11-30
 

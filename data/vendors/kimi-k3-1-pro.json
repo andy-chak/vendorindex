@@ -1,0 +1,108 @@
+{
+  "as_of": "2026-12-06T18:53:44.382Z",
+  "url": "https://vendorindex.dev/vendor/kimi-k3-1-pro/",
+  "vendor": {
+    "id": "kimi-k3-1-pro",
+    "name": "Kimi K3.1 Pro",
+    "type": "saas",
+    "categories": [
+      "llm-models"
+    ],
+    "compliance": []
+  },
+  "agent_friction": 80,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "openai",
+      "registry": "pypi",
+      "url": "https://platform.moonshot.ai/docs",
+      "official": false
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "kimi-k3-1-pro",
+      "name": "API (per-token)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {},
+      "overages": [
+        {
+          "metric": "input_mtok",
+          "unit_size": 1,
+          "per_unit": 2
+        },
+        {
+          "metric": "output_mtok",
+          "unit_size": 1,
+          "per_unit": 10
+        }
+      ],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 76.32,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 92,
+        "weight": 0.35,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 80.81,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 80,
+        "weight": 0.15,
+        "evidence": [
+          "https://platform.moonshot.ai/docs"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 10,
+      "monthly": 100
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 0,
+    "last_release_at": null,
+    "status_page": null,
+    "sources": [
+      "https://platform.moonshot.ai/docs"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}

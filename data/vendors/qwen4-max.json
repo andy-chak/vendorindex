@@ -1,0 +1,109 @@
+{
+  "as_of": "2026-12-06T18:53:44.382Z",
+  "url": "https://vendorindex.dev/vendor/qwen4-max/",
+  "vendor": {
+    "id": "qwen4-max",
+    "name": "Qwen4 Max",
+    "type": "saas",
+    "categories": [
+      "llm-models"
+    ],
+    "compliance": []
+  },
+  "agent_friction": 80,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "dashscope",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/dashscope/",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "qwen4-max",
+      "name": "API (per-token)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {},
+      "overages": [
+        {
+          "metric": "input_mtok",
+          "unit_size": 1,
+          "per_unit": 1.43
+        },
+        {
+          "metric": "output_mtok",
+          "unit_size": 1,
+          "per_unit": 4.28
+        }
+      ],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 75.22,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 88,
+        "weight": 0.35,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 89.46,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 80,
+        "weight": 0.15,
+        "evidence": [
+          "https://www.alibabacloud.com/help/en/model-studio"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 90,
+        "weight": 0.1,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 10,
+      "monthly": 42.8
+    }
+  ],
+  "health": {
+    "score": 90,
+    "incidents_90d": 0,
+    "downloads_trend_pct": -32,
+    "last_release_at": "2026-12-04",
+    "status_page": null,
+    "sources": [
+      "https://pypi.org/project/dashscope/",
+      "https://www.alibabacloud.com/help/en/model-studio"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}
