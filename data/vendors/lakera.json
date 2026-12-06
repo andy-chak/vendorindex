@@ -1,0 +1,96 @@
+{
+  "as_of": "2026-12-06T19:56:44.808Z",
+  "url": "https://vendorindex.dev/vendor/lakera/",
+  "vendor": {
+    "id": "lakera",
+    "name": "Lakera",
+    "type": "saas",
+    "categories": [
+      "guardrails"
+    ],
+    "compliance": [
+      "soc2",
+      "gdpr"
+    ]
+  },
+  "agent_friction": 80,
+  "sdks": [],
+  "observability": null,
+  "plans": [
+    {
+      "id": "lakera-pro",
+      "name": "Pro / Enterprise (quote-only)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {},
+      "overages": [],
+      "contact_sales": true
+    }
+  ],
+  "score": {
+    "total": null,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.4,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 0,
+        "weight": 0.13,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.07,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 80,
+        "weight": 0.15,
+        "evidence": [
+          "https://docs.lakera.ai"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 1000000,
+      "monthly": null
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 0,
+    "last_release_at": null,
+    "status_page": null,
+    "sources": [
+      "https://docs.lakera.ai",
+      "https://www.lakera.ai/pricing"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": {
+    "sentiment_index": 45,
+    "divergence": "none"
+  }
+}

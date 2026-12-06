@@ -22,6 +22,20 @@
       <description>new: No token markup; model spend billed via Vercel credits at provider cost. Bring-your-own keys free on a paid Vercel plan. No separate per-request gateway fee. Not self-hostable. — source: https://vercel.com/docs/ai-gateway/pricing (confidence 0.7)</description>
     </item>
     <item>
+      <title>Vapi — per minute platform fee (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/vapi/</link>
+      <guid isPermaLink="false">obs-vapi-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: $0.05/min platform fee; model providers billed at cost or $0 with BYO keys. All-in (STT+LLM+TTS) typically $0.082-0.129/min. Modeled at the platform fee only. — source: https://vapi.ai/pricing (confidence 0.85)</description>
+    </item>
+    <item>
+      <title>Retell AI — per minute pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/retell/</link>
+      <guid isPermaLink="false">obs-retell-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: ~$0.07/min all-in-ish (voice infrastructure ~$0.055/min + per-minute model line); $0.07-0.31/min depending on config. HIPAA included. Modeled at $0.07/min. — source: https://www.retellai.com/pricing (confidence 0.75)</description>
+    </item>
+    <item>
       <title>Qwen4 Max — token pricing (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/qwen4-max/</link>
       <guid isPermaLink="false">obs-qwen4-max-2026-12-06</guid>
@@ -34,6 +48,13 @@
       <guid isPermaLink="false">obs-portkey-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: Free tier available. Production $49/month includes 100k logs/mo, then $9 per additional 100k logs. No token markup (BYO keys). At 1M requests/mo ≈ $49 + 9×9 = $130/mo platform fee. — source: https://portkey.ai/pricing (confidence 0.8)</description>
+    </item>
+    <item>
+      <title>Pipecat — platform fee (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/pipecat/</link>
+      <guid isPermaLink="false">obs-pipecat-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (BSD) framework; self-host for $0 software. Pipecat Cloud (Daily) GA Jan 2026 at ~$0.01-0.03 per agent-minute (+ PSTN ~$0.018/min). STT/LLM/TTS are BYO. — source: https://www.daily.co/products/pipecat-cloud/ (confidence 0.8)</description>
     </item>
     <item>
       <title>OpenAI TTS — per 1k char pricing (2026-12-06)</title>
@@ -50,6 +71,20 @@
       <description>new: gpt-4o-transcribe $0.006/min ($0.36/hr, diarization included); gpt-4o-mini-transcribe $0.003/min. Modeled at gpt-4o-transcribe. — source: https://openai.com/api/pricing/ (confidence 0.85)</description>
     </item>
     <item>
+      <title>OpenAI Moderation — price (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/openai-moderation/</link>
+      <guid isPermaLink="false">obs-openai-moderation-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: The OpenAI moderation endpoint (omni-moderation-latest) is free to use. — source: https://platform.openai.com/docs/guides/moderation (confidence 0.9)</description>
+    </item>
+    <item>
+      <title>NeMo Guardrails — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/nemo-guardrails/</link>
+      <guid isPermaLink="false">obs-nemo-guardrails-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (Apache-2.0, Nvidia); self-hosted, $0 software. Rails defined in Colang; runs against your own models. — source: https://github.com/NVIDIA/NeMo-Guardrails/blob/main/LICENSE.md (confidence 0.9)</description>
+    </item>
+    <item>
       <title>Mistral Large 4 — token pricing (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/mistral-large-4/</link>
       <guid isPermaLink="false">obs-mistral-large-4-2026-12-06</guid>
@@ -57,11 +92,25 @@
       <description>new: Mistral Large 4 ~$0.70/1M input, ~$2.10/1M output on La Plateforme. — source: https://mistral.ai/pricing (confidence 0.75)</description>
     </item>
     <item>
+      <title>LiveKit — platform fee (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/livekit/</link>
+      <guid isPermaLink="false">obs-livekit-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (Apache-2.0); self-host the SFU + Agents for $0 software. LiveKit Cloud is ~$0.01 per agent session-minute. STT/LLM/TTS are BYO (billed by those providers). — source: https://livekit.io/pricing (confidence 0.8)</description>
+    </item>
+    <item>
       <title>LiteLLM — platform fee (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/litellm/</link>
       <guid isPermaLink="false">obs-litellm-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: Open-source (MIT) proxy; self-hosted, $0 software. No token markup (BYO provider keys pass through at cost). Managed Enterprise tier is custom-priced. You pay your own infra + model spend. — source: https://www.litellm.ai/pricing (confidence 0.9)</description>
+    </item>
+    <item>
+      <title>Lakera — pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/lakera/</link>
+      <guid isPermaLink="false">obs-lakera-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Community tier free (up to 10,000 requests/mo, 8k-token max prompt). Pro and Enterprise are quote-only (list price not published). Now Check Point AI Guardrails. — source: https://www.lakera.ai/pricing (confidence 0.8)</description>
     </item>
     <item>
       <title>Kimi K3.1 Pro — token pricing (2026-12-06)</title>
@@ -83,6 +132,13 @@
       <guid isPermaLink="false">obs-helicone-gateway-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: Open-source (Apache-2.0); self-host $0. Cloud free to 100k requests/mo, Pro $20/mo. Proxy/gateway with caching, rate-limiting and logging; no token markup (BYO keys). — source: https://www.helicone.ai/pricing (confidence 0.8)</description>
+    </item>
+    <item>
+      <title>Guardrails AI — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/guardrails-ai/</link>
+      <guid isPermaLink="false">obs-guardrails-ai-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (Apache-2.0); self-hosted, $0 software. Validators run locally or call your own models. A managed Guardrails Pro/Server exists (priced separately). — source: https://github.com/guardrails-ai/guardrails/blob/main/LICENSE (confidence 0.9)</description>
     </item>
     <item>
       <title>Google Cloud Speech-to-Text — per minute pricing (2026-12-06)</title>
@@ -139,6 +195,13 @@
       <guid isPermaLink="false">obs-cartesia-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: ~$0.038 per 1,000 characters (Sonic). Credit-based, shared across STT/TTS; realtime streaming included. — source: https://cartesia.ai/pricing (confidence 0.75)</description>
+    </item>
+    <item>
+      <title>Azure AI Content Safety — per 1k records pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/azure-content-safety/</link>
+      <guid isPermaLink="false">obs-azure-content-safety-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Prompt Shields ~$0.38 per 1,000 text records; text/image moderation priced per 1,000 records on the S0 tier. Free F0 tier with a hard monthly cap. Modeled at $0.38/1k. — source: https://azure.microsoft.com/en-us/pricing/details/cognitive-services/content-safety/ (confidence 0.75)</description>
     </item>
     <item>
       <title>AssemblyAI — per minute pricing (2026-12-06)</title>
@@ -503,69 +566,6 @@
       <guid isPermaLink="false">obs-polar-standard-2026-11-01</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>hike: 5% + $0.50 — source: https://polar.sh/pricing (confidence 0.85)</description>
-    </item>
-    <item>
-      <title>Plivo — sms rate us (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/plivo/</link>
-      <guid isPermaLink="false">obs-plivo-sms-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: $0.0077 per segment + carrier fees — source: https://www.plivo.com/sms/pricing/us/ (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Pinecone — pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/pinecone/</link>
-      <guid isPermaLink="false">obs-pinecone-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: $50/mo min; storage $0.33/GB; reads $16-18/M units, writes $4-4.5/M — source: https://www.pinecone.io/pricing/ (confidence 0.75)</description>
-    </item>
-    <item>
-      <title>pdfplumber — license cost (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/pdfplumber/</link>
-      <guid isPermaLink="false">obs-pdfplumber-2026-11-03</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: Open-source (MIT); self-hosted, $0 software cost. Compute borne by the user. — source: https://github.com/jsvine/pdfplumber/blob/stable/LICENSE.txt (confidence 0.95)</description>
-    </item>
-    <item>
-      <title>Paddle — transaction fee (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/paddle/</link>
-      <guid isPermaLink="false">obs-paddle-standard-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: 5% + $0.50 — source: https://www.paddle.com/pricing (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Opik — license cost (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/opik/</link>
-      <guid isPermaLink="false">obs-opik-2026-11-04</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: Open-source (Apache-2.0); self-hosted, $0 software cost. Comet-hosted cloud has a free tier and paid plans (~$19/mo). Compute borne by the user when self-hosted. — source: https://www.comet.com/site/pricing/ (confidence 0.8)</description>
-    </item>
-    <item>
-      <title>OpenRouter — gpt oss 120b pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/openrouter/</link>
-      <guid isPermaLink="false">obs-openrouter-2026-11-03</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: gpt-oss-120B passthrough (representative; range $0.03-0.35 in / $0.15-0.95 out across providers, no per-token markup + ~5.5% credit-purchase fee) — source: https://openrouter.ai/openai/gpt-oss-120b (confidence 0.7)</description>
-    </item>
-    <item>
-      <title>OpenAI Images (gpt-image) — per image pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/openai-images/</link>
-      <guid isPermaLink="false">obs-openai-images-2026-11-04</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: gpt-image per 1024x1024: ~$0.011 low quality, ~$0.053 medium, ~$0.211 high. Billed via image tokens. Modeled at the medium tier. — source: https://openai.com/api/pricing/ (confidence 0.75)</description>
-    </item>
-    <item>
-      <title>New Relic — pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/newrelic/</link>
-      <guid isPermaLink="false">obs-newrelic-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: 100GB + 1 user free; $0.40/GB over; full users $349/mo — source: https://newrelic.com/pricing (confidence 0.75)</description>
-    </item>
-    <item>
-      <title>Netlify — pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/netlify/</link>
-      <guid isPermaLink="false">obs-netlify-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: Pro $20/mo; bandwidth ~$0.13/GB (credit-based) — source: https://www.netlify.com/pricing/ (confidence 0.7)</description>
     </item>
   </channel>
 </rss>

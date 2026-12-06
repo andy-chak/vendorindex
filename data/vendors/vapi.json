@@ -1,0 +1,117 @@
+{
+  "as_of": "2026-12-06T19:56:44.808Z",
+  "url": "https://vendorindex.dev/vendor/vapi/",
+  "vendor": {
+    "id": "vapi",
+    "name": "Vapi",
+    "type": "saas",
+    "categories": [
+      "realtime-voice"
+    ],
+    "compliance": [
+      "soc2",
+      "hipaa"
+    ]
+  },
+  "agent_friction": 80,
+  "sdks": [
+    {
+      "language": "typescript",
+      "package": "@vapi-ai/web",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/@vapi-ai/web",
+      "official": true
+    },
+    {
+      "language": "python",
+      "package": "vapi_server_sdk",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/vapi-server-sdk/",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "vapi-platform",
+      "name": "Platform (per session-minute)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {},
+      "overages": [
+        {
+          "metric": "session_minutes",
+          "unit_size": 1,
+          "per_unit": 0.05
+        }
+      ],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 78.53,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.38,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 28.57,
+        "weight": 0.12,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.08,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 80,
+        "weight": 0.17,
+        "evidence": [
+          "https://docs.vapi.ai"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 85,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 10000,
+      "monthly": 500
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 0,
+    "last_release_at": null,
+    "status_page": "https://status.vapi.ai",
+    "sources": [
+      "https://pypi.org/project/vapi-server-sdk/",
+      "https://status.vapi.ai"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": {
+    "sentiment_index": 48,
+    "divergence": "none"
+  }
+}

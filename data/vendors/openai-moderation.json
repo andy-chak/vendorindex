@@ -1,0 +1,102 @@
+{
+  "as_of": "2026-12-06T19:56:44.808Z",
+  "url": "https://vendorindex.dev/vendor/openai-moderation/",
+  "vendor": {
+    "id": "openai-moderation",
+    "name": "OpenAI Moderation",
+    "type": "saas",
+    "categories": [
+      "guardrails"
+    ],
+    "compliance": [
+      "soc2"
+    ]
+  },
+  "agent_friction": 60,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "openai",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/openai/",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "openai-moderation-free",
+      "name": "Moderation endpoint (free)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {
+        "requests": 1000000000
+      },
+      "overages": [],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 67,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 50,
+        "weight": 0.4,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 100,
+        "weight": 0.13,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.07,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 60,
+        "weight": 0.15,
+        "evidence": [
+          "https://platform.openai.com/docs/guides/moderation"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 1000000,
+      "monthly": 0
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 0,
+    "last_release_at": null,
+    "status_page": "https://status.openai.com",
+    "sources": [
+      "https://pypi.org/project/openai/",
+      "https://status.openai.com"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}

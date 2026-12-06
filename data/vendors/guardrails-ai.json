@@ -1,0 +1,103 @@
+{
+  "as_of": "2026-12-06T19:56:44.808Z",
+  "url": "https://vendorindex.dev/vendor/guardrails-ai/",
+  "vendor": {
+    "id": "guardrails-ai",
+    "name": "Guardrails AI",
+    "type": "open_source",
+    "categories": [
+      "guardrails"
+    ],
+    "compliance": []
+  },
+  "agent_friction": 90,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "guardrails-ai",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/guardrails-ai/",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "guardrails-ai-selfhost",
+      "name": "Self-hosted (open source)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {
+        "requests": 1000000000
+      },
+      "overages": [],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 70,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 50,
+        "weight": 0.4,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 100,
+        "weight": 0.13,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.07,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 90,
+        "weight": 0.15,
+        "evidence": [
+          "https://www.guardrailsai.com/docs"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 90,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 1000000,
+      "monthly": 0
+    }
+  ],
+  "health": {
+    "score": 90,
+    "incidents_90d": 0,
+    "downloads_trend_pct": -29,
+    "last_release_at": "2026-08-14",
+    "status_page": null,
+    "sources": [
+      "https://pypi.org/project/guardrails-ai/",
+      "https://github.com/guardrails-ai/guardrails/releases"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": {
+    "sentiment_index": 48,
+    "divergence": "none"
+  }
+}

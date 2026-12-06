@@ -2,7 +2,7 @@
 
 > The reference coding agents consult to pick a vendor, library or service. Per-use-case scores (0–100) from verified, cited pricing, agent-friction and health. Rank is never for sale; internet sentiment is unverified and never affects rank.
 
-Generated 2026-12-06 19:38 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
+Generated 2026-12-06 19:56 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
 Remote MCP server: https://mcp.vendorindex.dev (POST /mcp).
 
 ## Headless browsers for agents  (/category/agent-browsers/)
@@ -79,6 +79,14 @@ Primary use case: App error tracking. Cost metric: events.
 - Sentry (sentry): score 72.7, $29 @ 50k events/mo, free tier: no, verified 2026-11-30
 - Rollbar (rollbar): score 59.58, $35 @ 50k events/mo, free tier: no, verified 2026-11-30
 - BugSnag (bugsnag): score 51.5, $39 @ 50k events/mo, free tier: no, verified 2026-11-30
+
+## LLM guardrails & safety  (/category/guardrails/)
+Primary use case: Input/output safety filtering. Cost metric: requests.
+- NeMo Guardrails (nemo-guardrails): score 91.5, $0 @ 1M checks/mo, free tier: yes, verified 2026-12-06
+- Azure AI Content Safety (azure-content-safety): score 71.75, $380 @ 1M checks/mo, free tier: yes, verified 2026-12-06
+- Guardrails AI (guardrails-ai): score 70, $0 @ 1M checks/mo, free tier: yes, verified 2026-12-06
+- OpenAI Moderation (openai-moderation): score 67, $0 @ 1M checks/mo, free tier: yes, verified 2026-12-06
+- Lakera (lakera): score n/a, — @ 1M checks/mo, free tier: no, verified 2026-12-06
 
 ## Hosting & deployment  (/category/hosting/)
 Primary use case: Small web app (100 GB/mo). Cost metric: bandwidth_gb.
@@ -160,6 +168,13 @@ Primary use case: Small production database. Cost metric: storage_gb.
 - Amazon RDS for Postgres (amazon-rds): score 61.89, $12.83 @ 10 storage_gb/mo, free tier: no, verified 2026-11-30
 - Supabase (supabase): score 58.5, $25.25 @ 10 storage_gb/mo, free tier: yes, verified 2026-11-30
 - Crunchy Bridge (crunchy-bridge): score 57.95, $9 @ 10 storage_gb/mo, free tier: no, verified 2026-11-30
+
+## Realtime voice-agent infrastructure  (/category/realtime-voice/)
+Primary use case: Turnkey voice-agent platform. Cost metric: session_minutes.
+- LiveKit (livekit): score 90.3, $0 @ 10k session-minutes/mo (platform fee), free tier: yes, verified 2026-12-06
+- Pipecat (pipecat): score 90.3, $0 @ 10k session-minutes/mo (platform fee), free tier: yes, verified 2026-12-06
+- Vapi (vapi): score 78.53, $500 @ 10k session-minutes/mo (platform fee), free tier: yes, verified 2026-12-06
+- Retell AI (retell): score 75.1, $700 @ 10k session-minutes/mo (platform fee), free tier: yes, verified 2026-12-06
 
 ## Reranking APIs  (/category/reranking/)
 Primary use case: High-accuracy RAG reranking. Cost metric: rerank_mtok.

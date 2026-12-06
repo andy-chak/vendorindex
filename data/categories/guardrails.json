@@ -1,0 +1,293 @@
+{
+  "as_of": "2026-12-06T19:56:44.808Z",
+  "url": "https://vendorindex.dev/category/guardrails/",
+  "category": {
+    "id": "guardrails",
+    "name": "LLM guardrails & safety",
+    "usage_metric": "requests"
+  },
+  "use_cases": [
+    {
+      "id": "safety-filtering",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.4
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.13
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.07
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.15
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "nemo-guardrails",
+          "total": 91.5,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gr-1m",
+              "name": "1M checks/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "azure-content-safety",
+          "total": 71.75,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 380
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gr-1m",
+              "name": "1M checks/mo",
+              "monthly": 380
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "guardrails-ai",
+          "total": 70,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gr-1m",
+              "name": "1M checks/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "openai-moderation",
+          "total": 67,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gr-1m",
+              "name": "1M checks/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "lakera",
+          "total": null,
+          "insufficient_data": true,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": null
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gr-1m",
+              "name": "1M checks/mo",
+              "monthly": null
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    },
+    {
+      "id": "cost-efficient-guardrails",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.12
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.43
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.07
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.13
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "nemo-guardrails",
+          "total": 91.7,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gr-1m",
+              "name": "1M checks/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "guardrails-ai",
+          "total": 90.2,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gr-1m",
+              "name": "1M checks/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "openai-moderation",
+          "total": 87.8,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gr-1m",
+              "name": "1M checks/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "azure-content-safety",
+          "total": 42.65,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 380
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gr-1m",
+              "name": "1M checks/mo",
+              "monthly": 380
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "lakera",
+          "total": null,
+          "insufficient_data": true,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": null
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "gr-1m",
+              "name": "1M checks/mo",
+              "monthly": null
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    }
+  ]
+}

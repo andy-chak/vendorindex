@@ -1,0 +1,114 @@
+{
+  "as_of": "2026-12-06T19:56:44.808Z",
+  "url": "https://vendorindex.dev/vendor/retell/",
+  "vendor": {
+    "id": "retell",
+    "name": "Retell AI",
+    "type": "saas",
+    "categories": [
+      "realtime-voice"
+    ],
+    "compliance": [
+      "soc2",
+      "hipaa"
+    ]
+  },
+  "agent_friction": 80,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "retell-sdk",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/retell-sdk/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "retell-sdk",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/retell-sdk",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "retell-platform",
+      "name": "Pay-as-you-go (per-minute)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {},
+      "overages": [
+        {
+          "metric": "session_minutes",
+          "unit_size": 1,
+          "per_unit": 0.07
+        }
+      ],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 75.1,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.38,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 0,
+        "weight": 0.12,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.08,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 80,
+        "weight": 0.17,
+        "evidence": [
+          "https://docs.retellai.com"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 85,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 10000,
+      "monthly": 700
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 0,
+    "last_release_at": null,
+    "status_page": "https://status.retellai.com",
+    "sources": [
+      "https://pypi.org/project/retell-sdk/",
+      "https://status.retellai.com"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}

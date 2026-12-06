@@ -1,0 +1,249 @@
+{
+  "as_of": "2026-12-06T19:56:44.808Z",
+  "url": "https://vendorindex.dev/category/realtime-voice/",
+  "category": {
+    "id": "realtime-voice",
+    "name": "Realtime voice-agent infrastructure",
+    "usage_metric": "session_minutes"
+  },
+  "use_cases": [
+    {
+      "id": "voice-agent-platform",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.38
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.12
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.08
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.17
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "livekit",
+          "total": 90.3,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "rv-10k",
+              "name": "10k session-minutes/mo (platform fee)",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "pipecat",
+          "total": 90.3,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "rv-10k",
+              "name": "10k session-minutes/mo (platform fee)",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "vapi",
+          "total": 78.53,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 500
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "rv-10k",
+              "name": "10k session-minutes/mo (platform fee)",
+              "monthly": 500
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "retell",
+          "total": 75.1,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 700
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "rv-10k",
+              "name": "10k session-minutes/mo (platform fee)",
+              "monthly": 700
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    },
+    {
+      "id": "cost-efficient-voice",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.12
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.43
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.08
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.12
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "livekit",
+          "total": 90.8,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "rv-10k",
+              "name": "10k session-minutes/mo (platform fee)",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "pipecat",
+          "total": 90.8,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "rv-10k",
+              "name": "10k session-minutes/mo (platform fee)",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "vapi",
+          "total": 57.39,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 500
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "rv-10k",
+              "name": "10k session-minutes/mo (platform fee)",
+              "monthly": 500
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "retell",
+          "total": 45.1,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 700
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "rv-10k",
+              "name": "10k session-minutes/mo (platform fee)",
+              "monthly": 700
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    }
+  ]
+}
