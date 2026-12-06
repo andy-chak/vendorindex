@@ -1,0 +1,249 @@
+{
+  "as_of": "2026-12-06T23:35:34.032Z",
+  "url": "https://vendorindex.dev/category/notifications/",
+  "category": {
+    "id": "notifications",
+    "name": "Notification infrastructure",
+    "usage_metric": "notifications"
+  },
+  "use_cases": [
+    {
+      "id": "multi-channel-notifications",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.38
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.15
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.07
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.15
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "novu",
+          "total": 90,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "nf-100k",
+              "name": "100k notifications/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "knock",
+          "total": 75,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 500
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "nf-100k",
+              "name": "100k notifications/mo",
+              "monthly": 500
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "courier",
+          "total": 73.5,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 500
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "nf-100k",
+              "name": "100k notifications/mo",
+              "monthly": 500
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "onesignal",
+          "total": 68.93,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 19
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "nf-100k",
+              "name": "100k notifications/mo",
+              "monthly": 19
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    },
+    {
+      "id": "cost-efficient-notifications",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.12
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.43
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.07
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.13
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "novu",
+          "total": 90.4,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "nf-100k",
+              "name": "100k notifications/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "onesignal",
+          "total": 87.27,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 19
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "nf-100k",
+              "name": "100k notifications/mo",
+              "monthly": 19
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "knock",
+          "total": 47.2,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 500
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "nf-100k",
+              "name": "100k notifications/mo",
+              "monthly": 500
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "we_rate_lower"
+        },
+        {
+          "vendor": "courier",
+          "total": 45.9,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 100000,
+              "monthly": 500
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "nf-100k",
+              "name": "100k notifications/mo",
+              "monthly": 500
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    }
+  ]
+}

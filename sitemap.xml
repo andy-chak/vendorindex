@@ -13,6 +13,8 @@
   <url><loc>https://vendorindex.dev/compare/trigger-dev-vs-inngest-vs-temporal/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/category/code-sandboxes/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/compare/e2b-vs-daytona-vs-cloudflare-sandbox/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/category/compliance-automation/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/compare/secureframe-vs-sprinto/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/category/doc-extraction/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/compare/docling-vs-marker-vs-mineru/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/category/embeddings-apis/</loc><lastmod>2026-11-30</lastmod></url>
@@ -33,6 +35,8 @@
   <url><loc>https://vendorindex.dev/compare/claude-sonnet-5-5-vs-deepseek-v4-vs-claude-opus-5-5/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/category/llm-observability/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/compare/langfuse-vs-opik-vs-arize-phoenix/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/category/notifications/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/compare/novu-vs-knock-vs-courier/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/category/object-storage/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/compare/cloudflare-r2-vs-tigris-vs-backblaze-b2/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/category/observability/</loc><lastmod>2026-11-30</lastmod></url>
@@ -41,12 +45,16 @@
   <url><loc>https://vendorindex.dev/compare/square-vs-stripe-vs-adyen/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/category/postgres-hosting/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/compare/railway-vs-neon-vs-amazon-rds/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/category/product-analytics/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/compare/posthog-vs-amplitude-vs-mixpanel/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/category/realtime-pubsub/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/compare/centrifugo-vs-ably-vs-pusher/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/category/realtime-voice/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/compare/livekit-vs-pipecat-vs-vapi/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/category/reranking/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/compare/bge-reranker-vs-mixedbread-rerank-vs-jina-reranker/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/category/secrets-management/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/compare/infisical-vs-vault-vs-onepassword/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/category/site-search/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/compare/meilisearch-vs-typesense-vs-elasticsearch/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/category/sms/</loc><lastmod>2026-11-30</lastmod></url>
@@ -54,6 +62,8 @@
   <url><loc>https://vendorindex.dev/category/transactional-email/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/compare/resend-vs-amazon-ses-vs-sendgrid/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/task/send-transactional-email-from-nextjs/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/category/usage-billing/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/compare/lago-vs-orb-vs-metronome/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/category/vector-databases/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/compare/zilliz-vs-chroma-vs-pgvector/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/category/voice-stt/</loc><lastmod>2026-12-06</lastmod></url>
@@ -70,6 +80,7 @@
   <url><loc>https://vendorindex.dev/vendor/amazon-rds/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/amazon-s3/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/amazon-ses/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/amplitude/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/anchor-browser/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/apify/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/appsignal/</loc><lastmod>2026-11-30</lastmod></url>
@@ -109,6 +120,7 @@
   <url><loc>https://vendorindex.dev/vendor/cognee/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/cohere-embed-5/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/cohere-rerank/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/courier/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/crunchy-bridge/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/datadog/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/daytona/</loc><lastmod>2026-11-30</lastmod></url>
@@ -117,6 +129,8 @@
   <url><loc>https://vendorindex.dev/vendor/deepseek-v4/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/descope/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/docling/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/doppler/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/drata/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/e2b/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/elasticsearch/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/elevenlabs/</loc><lastmod>2026-12-06</lastmod></url>
@@ -143,11 +157,14 @@
   <url><loc>https://vendorindex.dev/vendor/hume/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/hyperbrowser/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/ideogram/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/infisical/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/inngest/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/jina-embeddings-v5/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/jina-reranker/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/kimi-k3-1-pro/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/kinde/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/knock/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/lago/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/lakera/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/lancedb/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/langfuse/</loc><lastmod>2026-11-30</lastmod></url>
@@ -163,29 +180,37 @@
   <url><loc>https://vendorindex.dev/vendor/marker/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/meilisearch/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/mem0/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/metronome/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/mineru/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/minio/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/mistral-embed/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/mistral-large-4/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/mistral-ocr/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/mixedbread-rerank/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/mixpanel/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/modal/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/mongodb-atlas-vector/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/nemo-guardrails/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/neon/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/netlify/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/newrelic/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/novu/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/onepassword/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/onesignal/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/openai-images/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/openai-moderation/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/openai-transcribe/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/openai-tts/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/openmeter/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/openrouter/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/opik/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/orb/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/paddle/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/pdfplumber/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/pgvector/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/pinecone/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/pipecat/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/plausible/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/plivo/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/polar/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/portkey/</loc><lastmod>2026-12-06</lastmod></url>
@@ -206,10 +231,12 @@
   <url><loc>https://vendorindex.dev/vendor/retell/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/rollbar/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/scrapingbee/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/secureframe/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/sendgrid/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/sentry/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/serpapi/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/serper/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/sprinto/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/square/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/statsig/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/steel/</loc><lastmod>2026-11-30</lastmod></url>
@@ -231,7 +258,9 @@
   <url><loc>https://vendorindex.dev/vendor/typesense/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/unleash/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/unstructured/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/vanta/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/vapi/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/vault/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/vercel-ai-gateway/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/vercel-blob/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/vercel-sandbox/</loc><lastmod>2026-11-30</lastmod></url>

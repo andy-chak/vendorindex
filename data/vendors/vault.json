@@ -1,0 +1,106 @@
+{
+  "as_of": "2026-12-06T23:35:34.032Z",
+  "url": "https://vendorindex.dev/vendor/vault/",
+  "vendor": {
+    "id": "vault",
+    "name": "HashiCorp Vault",
+    "type": "open_source",
+    "categories": [
+      "secrets-management"
+    ],
+    "compliance": [
+      "soc2",
+      "hipaa",
+      "iso27001",
+      "gdpr",
+      "pci"
+    ]
+  },
+  "agent_friction": 75,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "hvac",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/hvac/",
+      "official": false
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "vault-selfhost",
+      "name": "Community (self-hosted)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {
+        "seats": 1000000000
+      },
+      "overages": [],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 85.5,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.38,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.07,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 75,
+        "weight": 0.15,
+        "evidence": [
+          "https://developer.hashicorp.com/vault/docs"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 85,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 85,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 25,
+      "monthly": 0
+    }
+  ],
+  "health": {
+    "score": 85,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 5.9,
+    "last_release_at": "2025-10-30",
+    "status_page": "https://status.hashicorp.com",
+    "sources": [
+      "https://pypi.org/project/hvac/",
+      "https://github.com/hashicorp/vault/releases"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}

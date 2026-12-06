@@ -1,0 +1,249 @@
+{
+  "as_of": "2026-12-06T23:35:34.032Z",
+  "url": "https://vendorindex.dev/category/compliance-automation/",
+  "category": {
+    "id": "compliance-automation",
+    "name": "Compliance & security automation",
+    "usage_metric": "seats"
+  },
+  "use_cases": [
+    {
+      "id": "soc2-automation",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.45
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.12
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.05
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.08
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.15
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "secureframe",
+          "total": 79.6,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 50,
+              "monthly": 625
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ca-50",
+              "name": "Startup (~50 employees)",
+              "monthly": 625
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "sprinto",
+          "total": 67.6,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 50,
+              "monthly": 791.67
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ca-50",
+              "name": "Startup (~50 employees)",
+              "monthly": 791.67
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "drata",
+          "total": null,
+          "insufficient_data": true,
+          "costs": [
+            {
+              "volume": 50,
+              "monthly": null
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ca-50",
+              "name": "Startup (~50 employees)",
+              "monthly": null
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "vanta",
+          "total": null,
+          "insufficient_data": true,
+          "costs": [
+            {
+              "volume": 50,
+              "monthly": null
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ca-50",
+              "name": "Startup (~50 employees)",
+              "monthly": null
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    },
+    {
+      "id": "multi-framework-breadth",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.5
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.1
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.05
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.05
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.15
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "secureframe",
+          "total": 82,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 50,
+              "monthly": 625
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ca-50",
+              "name": "Startup (~50 employees)",
+              "monthly": 625
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "sprinto",
+          "total": 72,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 50,
+              "monthly": 791.67
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ca-50",
+              "name": "Startup (~50 employees)",
+              "monthly": 791.67
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "drata",
+          "total": null,
+          "insufficient_data": true,
+          "costs": [
+            {
+              "volume": 50,
+              "monthly": null
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ca-50",
+              "name": "Startup (~50 employees)",
+              "monthly": null
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "vanta",
+          "total": null,
+          "insufficient_data": true,
+          "costs": [
+            {
+              "volume": 50,
+              "monthly": null
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ca-50",
+              "name": "Startup (~50 employees)",
+              "monthly": null
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    }
+  ]
+}

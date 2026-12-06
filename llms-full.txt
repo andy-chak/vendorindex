@@ -2,7 +2,7 @@
 
 > The reference coding agents consult to pick a vendor, library or service. Per-use-case scores (0–100) from verified, cited pricing, agent-friction and health. Rank is never for sale; internet sentiment is unverified and never affects rank.
 
-Generated 2026-12-06 23:24 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
+Generated 2026-12-06 23:35 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
 Remote MCP server: https://mcp.vendorindex.dev (POST /mcp).
 
 ## Headless browsers for agents  (/category/agent-browsers/)
@@ -56,6 +56,13 @@ Primary use case: Agent code execution (fast, isolated). Cost metric: vcpu_hours
 - Cloudflare Sandboxes (cloudflare-sandbox): score 68.78, $41 @ 500 vCPU-hours/mo, free tier: no, verified 2026-11-30
 - Modal (modal): score 65.99, $47.50 @ 500 vCPU-hours/mo, free tier: yes, verified 2026-11-30
 - Vercel Sandbox (vercel-sandbox): score 50.5, $50 @ 500 vCPU-hours/mo, free tier: yes, verified 2026-11-30
+
+## Compliance & security automation  (/category/compliance-automation/)
+Primary use case: SOC 2 automation (first audit). Cost metric: seats.
+- Secureframe (secureframe): score 79.6, $625 @ Startup (~50 employees), free tier: no, verified 2026-12-06
+- Sprinto (sprinto): score 67.6, $791.67 @ Startup (~50 employees), free tier: no, verified 2026-12-06
+- Drata (drata): score n/a, — @ Startup (~50 employees), free tier: no, verified 2026-12-06
+- Vanta (vanta): score n/a, — @ Startup (~50 employees), free tier: no, verified 2026-12-06
 
 ## PDF & document extraction  (/category/doc-extraction/)
 Primary use case: Bulk text/markdown extraction for RAG. Cost metric: pages.
@@ -158,6 +165,13 @@ Primary use case: Production tracing & debugging. Cost metric: traces.
 - LangSmith (langsmith): score 77.75, $84 @ 100k traces/mo, free tier: no, verified 2026-11-30
 - Braintrust (braintrust): score 66.5, $249 @ 100k traces/mo, free tier: no, verified 2026-11-30
 
+## Notification infrastructure  (/category/notifications/)
+Primary use case: Multi-channel notification workflows. Cost metric: notifications.
+- Novu (novu): score 90, $0 @ 100k notifications/mo, free tier: yes, verified 2026-12-06
+- Knock (knock): score 75, $500 @ 100k notifications/mo, free tier: yes, verified 2026-12-06
+- Courier (courier): score 73.5, $500 @ 100k notifications/mo, free tier: yes, verified 2026-12-06
+- OneSignal (onesignal): score 68.93, $19 @ 100k notifications/mo, free tier: no, verified 2026-12-06
+
 ## Object storage  (/category/object-storage/)
 Primary use case: App file & asset storage. Cost metric: storage_gb.
 - Cloudflare R2 (cloudflare-r2): score 75.64, $1.35 @ 100 storage_gb/mo, free tier: yes, verified 2026-11-30
@@ -195,6 +209,13 @@ Primary use case: Small production database. Cost metric: storage_gb.
 - Supabase (supabase): score 58.5, $25.25 @ 10 storage_gb/mo, free tier: yes, verified 2026-11-30
 - Crunchy Bridge (crunchy-bridge): score 57.95, $9 @ 10 storage_gb/mo, free tier: no, verified 2026-11-30
 
+## Product analytics  (/category/product-analytics/)
+Primary use case: Product analytics (funnels, retention). Cost metric: events.
+- PostHog (posthog): score 89.66, $308.70 @ 10M events/mo, free tier: yes, verified 2026-12-06
+- Amplitude (amplitude): score 84.21, $720 @ 10M events/mo, free tier: no, verified 2026-12-06
+- Mixpanel (mixpanel): score 73.5, $2520 @ 10M events/mo, free tier: yes, verified 2026-12-06
+- Plausible (plausible): score 63.17, $0 @ 10M events/mo, free tier: yes, verified 2026-12-06
+
 ## Realtime & pub/sub infrastructure  (/category/realtime-pubsub/)
 Primary use case: Production realtime infrastructure. Cost metric: messages.
 - Centrifugo (centrifugo): score 91.5, $0 @ 10M messages/mo, free tier: yes, verified 2026-12-06
@@ -216,6 +237,13 @@ Primary use case: High-accuracy RAG reranking. Cost metric: rerank_mtok.
 - Jina Reranker (jina-reranker): score 79.55, $2 @ 100M tokens/mo, free tier: yes, verified 2026-11-30
 - Cohere Rerank (cohere-rerank): score 75.35, $5 @ 100M tokens/mo, free tier: yes, verified 2026-11-30
 - Voyage Rerank (voyage-rerank): score 74.9, $5 @ 100M tokens/mo, free tier: yes, verified 2026-11-30
+
+## Secrets management  (/category/secrets-management/)
+Primary use case: Team secrets management. Cost metric: seats.
+- Infisical (infisical): score 91.5, $0 @ 25 developer seats, free tier: yes, verified 2026-12-06
+- HashiCorp Vault (vault): score 85.5, $0 @ 25 developer seats, free tier: yes, verified 2026-12-06
+- 1Password (onepassword): score 81.29, $199.75 @ 25 developer seats, free tier: yes, verified 2026-12-06
+- Doppler (doppler): score 76.5, $525 @ 25 developer seats, free tier: yes, verified 2026-12-06
 
 ## Site & product search APIs  (/category/site-search/)
 Primary use case: Search relevance & features. Cost metric: search_requests.
@@ -239,6 +267,13 @@ Primary use case: Transactional email. Cost metric: emails.
 - Twilio SendGrid (sendgrid): score 63.35, $19.95 @ 3k emails/mo, free tier: no, verified 2026-11-30
 - Mailgun (mailgun): score 61.41, $15 @ 3k emails/mo, free tier: no, verified 2026-11-30
 - Postmark (postmark): score 52.75, $15 @ 3k emails/mo, free tier: no, verified 2026-11-30
+
+## Usage-based billing & metering  (/category/usage-billing/)
+Primary use case: Metering + invoicing. Cost metric: events.
+- Lago (lago): score 89, $0 @ 1M metered events/mo (event fee only), free tier: yes, verified 2026-12-06
+- Orb (orb): score 78.5, $30 @ 1M metered events/mo (event fee only), free tier: yes, verified 2026-12-06
+- Metronome (metronome): score 74, $40 @ 1M metered events/mo (event fee only), free tier: yes, verified 2026-12-06
+- OpenMeter (openmeter): score 69, $0 @ 1M metered events/mo (event fee only), free tier: yes, verified 2026-12-06
 
 ## Vector databases  (/category/vector-databases/)
 Primary use case: RAG / embeddings store. Cost metric: storage_gb.

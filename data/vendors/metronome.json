@@ -1,0 +1,113 @@
+{
+  "as_of": "2026-12-06T23:35:34.032Z",
+  "url": "https://vendorindex.dev/vendor/metronome/",
+  "vendor": {
+    "id": "metronome",
+    "name": "Metronome",
+    "type": "saas",
+    "categories": [
+      "usage-billing"
+    ],
+    "compliance": [
+      "soc2"
+    ]
+  },
+  "agent_friction": 80,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "metronome-sdk",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/metronome-sdk/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "@metronome/sdk",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/@metronome/sdk",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "metronome-usage",
+      "name": "Usage (event fee)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {},
+      "overages": [
+        {
+          "metric": "events",
+          "unit_size": 1000,
+          "per_unit": 0.04
+        }
+      ],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 74,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.4,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 0,
+        "weight": 0.12,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.08,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 80,
+        "weight": 0.15,
+        "evidence": [
+          "https://docs.metronome.com"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 90,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 85,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 1000000,
+      "monthly": 40
+    }
+  ],
+  "health": {
+    "score": 90,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 0,
+    "last_release_at": null,
+    "status_page": "https://status.metronome.com",
+    "sources": [
+      "https://pypi.org/project/metronome-sdk/",
+      "https://status.metronome.com"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}

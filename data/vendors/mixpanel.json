@@ -1,0 +1,117 @@
+{
+  "as_of": "2026-12-06T23:35:34.032Z",
+  "url": "https://vendorindex.dev/vendor/mixpanel/",
+  "vendor": {
+    "id": "mixpanel",
+    "name": "Mixpanel",
+    "type": "saas",
+    "categories": [
+      "product-analytics"
+    ],
+    "compliance": [
+      "soc2",
+      "hipaa",
+      "gdpr"
+    ]
+  },
+  "agent_friction": 80,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "mixpanel",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/mixpanel/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "mixpanel",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/mixpanel",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "mixpanel-growth",
+      "name": "Growth (per-event)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {
+        "events": 1000000
+      },
+      "overages": [
+        {
+          "metric": "events",
+          "unit_size": 1000,
+          "per_unit": 0.28
+        }
+      ],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 73.5,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.38,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 0,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.07,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 80,
+        "weight": 0.15,
+        "evidence": [
+          "https://docs.mixpanel.com"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 85,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 10000000,
+      "monthly": 2520
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 19.1,
+    "last_release_at": "2026-12-03",
+    "status_page": "https://www.mixpanelstatus.com",
+    "sources": [
+      "https://pypi.org/project/mixpanel/",
+      "https://www.mixpanelstatus.com"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}

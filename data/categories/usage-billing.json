@@ -1,0 +1,249 @@
+{
+  "as_of": "2026-12-06T23:35:34.032Z",
+  "url": "https://vendorindex.dev/category/usage-billing/",
+  "category": {
+    "id": "usage-billing",
+    "name": "Usage-based billing & metering",
+    "usage_metric": "events"
+  },
+  "use_cases": [
+    {
+      "id": "metering-billing",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.4
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.12
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.08
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.15
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "lago",
+          "total": 89,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ub-1m",
+              "name": "1M metered events/mo (event fee only)",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "orb",
+          "total": 78.5,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 30
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ub-1m",
+              "name": "1M metered events/mo (event fee only)",
+              "monthly": 30
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "metronome",
+          "total": 74,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 40
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ub-1m",
+              "name": "1M metered events/mo (event fee only)",
+              "monthly": 40
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "openmeter",
+          "total": 69,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ub-1m",
+              "name": "1M metered events/mo (event fee only)",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    },
+    {
+      "id": "cost-efficient-metering",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.12
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.4
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.08
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.12
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.13
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "lago",
+          "total": 89.6,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ub-1m",
+              "name": "1M metered events/mo (event fee only)",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "openmeter",
+          "total": 89.3,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ub-1m",
+              "name": "1M metered events/mo (event fee only)",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "orb",
+          "total": 57.65,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 30
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ub-1m",
+              "name": "1M metered events/mo (event fee only)",
+              "monthly": 30
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "metronome",
+          "total": 46.15,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 40
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ub-1m",
+              "name": "1M metered events/mo (event fee only)",
+              "monthly": 40
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    }
+  ]
+}

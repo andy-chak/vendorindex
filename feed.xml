@@ -36,11 +36,25 @@
       <description>new: No token markup; model spend billed via Vercel credits at provider cost. Bring-your-own keys free on a paid Vercel plan. No separate per-request gateway fee. Not self-hostable. — source: https://vercel.com/docs/ai-gateway/pricing (confidence 0.7)</description>
     </item>
     <item>
+      <title>HashiCorp Vault — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/vault/</link>
+      <guid isPermaLink="false">obs-vault-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Vault Community Edition is free to self-host ($0 software, BSL 1.1). HCP Vault / Vault Enterprise are usage- and quote-based (not published). Self-host modeled at $0. — source: https://www.hashicorp.com/products/vault/pricing (confidence 0.85)</description>
+    </item>
+    <item>
       <title>Vapi — per minute platform fee (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/vapi/</link>
       <guid isPermaLink="false">obs-vapi-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: $0.05/min platform fee; model providers billed at cost or $0 with BYO keys. All-in (STT+LLM+TTS) typically $0.082-0.129/min. Modeled at the platform fee only. — source: https://vapi.ai/pricing (confidence 0.85)</description>
+    </item>
+    <item>
+      <title>Vanta — pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/vanta/</link>
+      <guid isPermaLink="false">obs-vanta-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Quote-only — every tier routes to a sales form; no public price. Third-party estimates put a small company (1-20 employees) around $14k/year (Vanta Core slightly below ~$10k). Not modeled (contact sales). — source: https://www.vanta.com/pricing (confidence 0.8)</description>
     </item>
     <item>
       <title>Unleash — license cost (2026-12-06)</title>
@@ -106,6 +120,20 @@
       <description>new: 2.9% + 30¢ online (card-not-present); 2.6% + 10¢ card-present (in-person). No monthly fee on the standard plan. Modeled at the online rate. — source: https://squareup.com/us/en/payments/our-fees (confidence 0.9)</description>
     </item>
     <item>
+      <title>Sprinto — annual pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/sprinto/</link>
+      <guid isPermaLink="false">obs-sprinto-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Semi-public list prices start ~$9,500/year; final pricing is sales-led. Modeled at ~$9,500/yr ($792/mo), flagged as approximate. — source: https://sprinto.com/pricing (confidence 0.6)</description>
+    </item>
+    <item>
+      <title>Secureframe — annual pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/secureframe/</link>
+      <guid isPermaLink="false">obs-secureframe-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Fundamentals tier published starting price $7,500/year (the only major player with public pricing); scales to ~$20k/year with more frameworks. Modeled at $625/month ($7,500/yr). — source: https://secureframe.com/pricing (confidence 0.8)</description>
+    </item>
+    <item>
       <title>Retell AI — per minute pricing (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/retell/</link>
       <guid isPermaLink="false">obs-retell-2026-12-06</guid>
@@ -148,11 +176,25 @@
       <description>new: Feature flags are free alongside PostHog analytics (1M events/month free, then from $0.00005/event). MIT, self-hostable for $0. Flags do not add a separate per-MAU charge. — source: https://posthog.com/pricing (confidence 0.8)</description>
     </item>
     <item>
+      <title>PostHog — per event pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/posthog/</link>
+      <guid isPermaLink="false">obs-posthog-analytics-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Analytics: 1M events/mo free, then usage-tiered from ~$0.0000343/event (1-2M) down to $0.000009 at huge scale. MIT self-host $0. At 10M events ≈ $309. — source: https://posthog.com/pricing (confidence 0.8)</description>
+    </item>
+    <item>
       <title>Portkey — platform fee (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/portkey/</link>
       <guid isPermaLink="false">obs-portkey-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: Free tier available. Production $49/month includes 100k logs/mo, then $9 per additional 100k logs. No token markup (BYO keys). At 1M requests/mo ≈ $49 + 9×9 = $130/mo platform fee. — source: https://portkey.ai/pricing (confidence 0.8)</description>
+    </item>
+    <item>
+      <title>Plausible — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/plausible/</link>
+      <guid isPermaLink="false">obs-plausible-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (AGPL-3.0); self-hosted, $0 software. Cloud is pageview-tier priced. Privacy-first/cookie-less; lighter than full product analytics. Self-host modeled at $0. — source: https://plausible.io/docs (confidence 0.85)</description>
     </item>
     <item>
       <title>Pipecat — platform fee (2026-12-06)</title>
@@ -167,6 +209,20 @@
       <guid isPermaLink="false">obs-pgvector-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: Open-source Postgres extension (PostgreSQL License); $0 software. Runs inside any Postgres you already pay for — no separate vector-DB cost. Managed-Postgres hosts bundle it at no extra charge. — source: https://github.com/pgvector/pgvector/blob/master/LICENSE (confidence 0.95)</description>
+    </item>
+    <item>
+      <title>Orb — pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/orb/</link>
+      <guid isPermaLink="false">obs-orb-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: ~0.6% of billing volume + $0.03 per 1,000 events. At 1M events the event fee is ~$30; the 0.6% revenue cut (usually the larger line) is not modeled here. — source: https://www.withorb.com/pricing (confidence 0.6)</description>
+    </item>
+    <item>
+      <title>OpenMeter — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/openmeter/</link>
+      <guid isPermaLink="false">obs-openmeter-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (Apache-2.0); self-hosted, $0 software. Cloud ~$20/1M events + 0.4% of billing volume (now Kong Konnect Metering &amp; Billing). Self-host modeled at $0. — source: https://openmeter.io/pricing (confidence 0.8)</description>
     </item>
     <item>
       <title>OpenAI TTS — per 1k char pricing (2026-12-06)</title>
@@ -190,6 +246,27 @@
       <description>new: The OpenAI moderation endpoint (omni-moderation-latest) is free to use. — source: https://platform.openai.com/docs/guides/moderation (confidence 0.9)</description>
     </item>
     <item>
+      <title>OneSignal — per mau pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/onesignal/</link>
+      <guid isPermaLink="false">obs-onesignal-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Growth ~$19/month + $0.012 per MAU (subscriber), NOT per-notification — so high send volumes to a fixed audience are cheap. Modeled at the $19 floor (MAU model, flagged). — source: https://onesignal.com/pricing (confidence 0.6)</description>
+    </item>
+    <item>
+      <title>1Password — per seat pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/onepassword/</link>
+      <guid isPermaLink="false">obs-onepassword-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: 1Password Business $7.99/user/month (includes Secrets Automation, CLI, Connect, SDKs). Cheapest per-seat of the managed options. — source: https://1password.com/business-pricing (confidence 0.85)</description>
+    </item>
+    <item>
+      <title>Novu — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/novu/</link>
+      <guid isPermaLink="false">obs-novu-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (Apache-2.0); self-hosted, $0 software. Cloud Free (10k/mo), Team $250/mo (250k). Self-host modeled at $0. — source: https://novu.co/pricing (confidence 0.85)</description>
+    </item>
+    <item>
       <title>NeMo Guardrails — license cost (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/nemo-guardrails/</link>
       <guid isPermaLink="false">obs-nemo-guardrails-2026-12-06</guid>
@@ -204,6 +281,13 @@
       <description>new: Vector search is included in Atlas clusters; a small dedicated M10 cluster is ~$57/month. Usage scales from ~$5,000 to $70,000/year by workload. Modeled at an M10 small cluster. — source: https://www.mongodb.com/pricing (confidence 0.6)</description>
     </item>
     <item>
+      <title>Mixpanel — per event pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/mixpanel/</link>
+      <guid isPermaLink="false">obs-mixpanel-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: 1M events/mo free; Growth ~$0.28 per 1,000 events (annual plans cheaper — ~$0.84k-1.18k at 10M). Modeled at the monthly $0.28/1k rate (flagged — annual is lower). — source: https://mixpanel.com/pricing (confidence 0.6)</description>
+    </item>
+    <item>
       <title>Mistral Large 4 — token pricing (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/mistral-large-4/</link>
       <guid isPermaLink="false">obs-mistral-large-4-2026-12-06</guid>
@@ -216,6 +300,13 @@
       <guid isPermaLink="false">obs-minio-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: Open-source (AGPL-3.0); self-hosted, $0 software. Storage/compute are the user's. A commercial license + enterprise support (SUBNET) are priced separately. — source: https://github.com/minio/minio/blob/master/LICENSE (confidence 0.9)</description>
+    </item>
+    <item>
+      <title>Metronome — pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/metronome/</link>
+      <guid isPermaLink="false">obs-metronome-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: ~0.8% of billing volume + $0.04 per 1,000 events. At 1M events the event fee is ~$40; the 0.8% revenue cut is not modeled. Part of Stripe since Jan 2026. — source: https://metronome.com/pricing (confidence 0.6)</description>
     </item>
     <item>
       <title>Meilisearch — license cost (2026-12-06)</title>
@@ -260,6 +351,20 @@
       <description>new: Community tier free (up to 10,000 requests/mo, 8k-token max prompt). Pro and Enterprise are quote-only (list price not published). Now Check Point AI Guardrails. — source: https://www.lakera.ai/pricing (confidence 0.8)</description>
     </item>
     <item>
+      <title>Lago — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/lago/</link>
+      <guid isPermaLink="false">obs-lago-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (AGPL-3.0); self-hosted, $0 software and NO % of billing volume. Managed Lago Cloud is offered (usage/quote). Self-host modeled at $0. — source: https://www.getlago.com/pricing (confidence 0.85)</description>
+    </item>
+    <item>
+      <title>Knock — per notification pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/knock/</link>
+      <guid isPermaLink="false">obs-knock-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Free 10k notifications/mo; Starter $250/mo for 50k ($0.005/notification). Counts one message per user per channel. Modeled at $0.005/notification. — source: https://knock.app/pricing (confidence 0.75)</description>
+    </item>
+    <item>
       <title>Kinde — per mau pricing (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/kinde/</link>
       <guid isPermaLink="false">obs-kinde-2026-12-06</guid>
@@ -279,6 +384,13 @@
       <guid isPermaLink="false">obs-inngest-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: Free 50k executions/mo; Pro $99/mo includes 1M executions, then $50 per additional million ($0.40/1k runs on Pro beyond included). Modeled at Pro (1M included). — source: https://www.inngest.com/pricing (confidence 0.85)</description>
+    </item>
+    <item>
+      <title>Infisical — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/infisical/</link>
+      <guid isPermaLink="false">obs-infisical-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (MIT); self-hosted, $0 software. Cloud Pro ~$23/identity/month (humans + machines both count as identities). Self-host modeled at $0. — source: https://infisical.com/pricing (confidence 0.85)</description>
     </item>
     <item>
       <title>Hume — per 1k char pricing (2026-12-06)</title>
@@ -330,6 +442,20 @@
       <description>new: Self-hostable under the Elastic License / AGPL; $0 software. Elastic Cloud is resource-based from ~$95/mo. Self-host modeled at $0 (ops/compute borne by the user). — source: https://www.elastic.co/pricing (confidence 0.8)</description>
     </item>
     <item>
+      <title>Drata — pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/drata/</link>
+      <guid isPermaLink="false">obs-drata-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Quote-only — no public tiers; routes to sales. Third-party estimates put a small company (1-50 FTEs) around $15k/year. Not modeled (contact sales). — source: https://drata.com/pricing (confidence 0.8)</description>
+    </item>
+    <item>
+      <title>Doppler — per seat pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/doppler/</link>
+      <guid isPermaLink="false">obs-doppler-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Doppler Team ~$21/user/month (billed per human user; machine service tokens included). Free developer tier for small teams; Enterprise custom. — source: https://www.doppler.com/pricing (confidence 0.8)</description>
+    </item>
+    <item>
       <title>Descope — per mau pricing (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/descope/</link>
       <guid isPermaLink="false">obs-descope-2026-12-06</guid>
@@ -356,6 +482,13 @@
       <guid isPermaLink="false">obs-deepgram-stt-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: Nova-3 streaming $0.0048/min (monolingual), $0.0058/min multilingual; pre-recorded $0.0043/min. Pay-as-you-go, $200 free credit. — source: https://deepgram.com/pricing (confidence 0.9)</description>
+    </item>
+    <item>
+      <title>Courier — per notification pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/courier/</link>
+      <guid isPermaLink="false">obs-courier-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Free 10k notifications/mo, then $0.005 per notification (counts each send as 1 unit, not per-channel). At 100k = $500. — source: https://www.courier.com/pricing (confidence 0.8)</description>
     </item>
     <item>
       <title>Cloudflare AI Gateway — platform fee (2026-12-06)</title>
@@ -414,6 +547,13 @@
       <description>new: Universal-2 async $0.15/hr ($0.0025/min); STT-3.7 $0.21/hr; streaming realtime $0.30/hr ($0.005/min); voice-agent realtime $0.45/hr. Modeled at Universal-2 async. — source: https://www.assemblyai.com/pricing (confidence 0.9)</description>
     </item>
     <item>
+      <title>Amplitude — per mtu pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/amplitude/</link>
+      <guid isPermaLink="false">obs-amplitude-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Bills per monthly tracked user (~$0.049/MTU), NOT per-event; free to 10k MTUs / ~2M events. A ~10M-event workload lands around $720/mo on Plus (annual cheaper). Modeled as a flat ~$720 estimate (MTU model, flagged). — source: https://amplitude.com/pricing (confidence 0.5)</description>
+    </item>
+    <item>
       <title>Algolia — per search pricing (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/algolia/</link>
       <guid isPermaLink="false">obs-algolia-2026-12-06</guid>
@@ -426,146 +566,6 @@
       <guid isPermaLink="false">obs-adyen-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: Interchange++: $0.13 processing fee + 0.60% markup over interchange for Visa/Mastercard. Effective all-in rate varies by card mix (~2.1-2.6% typical). Modeled at ~2.6% + $0.13 all-in estimate (flagged). — source: https://www.adyen.com/pricing (confidence 0.6)</description>
-    </item>
-    <item>
-      <title>Ably — per message pricing (2026-12-06)</title>
-      <link>https://vendorindex.dev/vendor/ably/</link>
-      <guid isPermaLink="false">obs-ably-2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description>new: $2.50 per million messages + $1.00/M connection-minutes + $1.00/M channel-minutes (volume discounts to $0.50/M messages). Free tier, Standard $29/mo, Pro $399/mo. Modeled on messages only. — source: https://ably.com/pricing (confidence 0.8)</description>
-    </item>
-    <item>
-      <title>Zep — monthly pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/zep/</link>
-      <guid isPermaLink="false">obs-zep-2026-11-04</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: Flex plan $125/month (as of July 2026; the '$25' seen online is a credit top-up, not the plan price). Meters ingested Episodes at 1 credit / 350 bytes; retrieval, storage and users are not metered. Free tier deprecated in 2026; 10k free credits/mo to start. Graphiti engine is open source (Apache-2.0). — source: https://www.getzep.com/pricing (confidence 0.7)</description>
-    </item>
-    <item>
-      <title>WorkOS — free mau (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/workos/</link>
-      <guid isPermaLink="false">obs-workos-authkit-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: 1000000 — source: https://workos.com/pricing (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Weaviate — pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/weaviate/</link>
-      <guid isPermaLink="false">obs-weaviate-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: $45/mo min; $0.00465/1M vector dims; storage $0.12/GiB — source: https://weaviate.io/pricing (confidence 0.75)</description>
-    </item>
-    <item>
-      <title>Voyage Rerank — per token pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/voyage-rerank/</link>
-      <guid isPermaLink="false">obs-voyage-rerank-2026-11-04</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: rerank-3 $0.05 per 1M tokens; rerank-3-lite $0.02 per 1M. rerank-2.5 includes 200M free tokens/month. Billed on query tokens x doc count + document tokens. — source: https://docs.voyageai.com/docs/pricing (confidence 0.8)</description>
-    </item>
-    <item>
-      <title>Voyage voyage-4-lite — token pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/voyage-4-lite/</link>
-      <guid isPermaLink="false">obs-voyage-4-lite-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: $0.02/1M input tokens (200M free) — source: https://docs.voyageai.com/docs/pricing (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Voyage voyage-4-large — token pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/voyage-4-large/</link>
-      <guid isPermaLink="false">obs-voyage-4-large-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: $0.12/1M input tokens (200M free) — source: https://docs.voyageai.com/docs/pricing (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Vonage — sms rate us (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/vonage/</link>
-      <guid isPermaLink="false">obs-vonage-sms-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: $0.0086 per segment + carrier fees — source: https://www.vonage.com/communications-apis/messages/pricing/ (confidence 0.75)</description>
-    </item>
-    <item>
-      <title>Vercel Sandbox — per second pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/vercel-sandbox/</link>
-      <guid isPermaLink="false">obs-vercel-sandbox-2026-11-04</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: Billed on active CPU + provisioned memory per second; bundled with Vercel platform usage. A clear per-vCPU-hour rate is not prominently published — modeled at ~$0.10/vCPU-hour (approximate, flagged). — source: https://vercel.com/docs/vercel-sandbox/pricing (confidence 0.5)</description>
-    </item>
-    <item>
-      <title>Vercel Blob — storage and egress (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/vercel-blob/</link>
-      <guid isPermaLink="false">obs-vercel-blob-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: storage $0.023/GB-mo, data transfer $0.05/GB — source: https://vercel.com/docs/vercel-blob/usage-and-pricing (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Vercel — pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/vercel/</link>
-      <guid isPermaLink="false">obs-vercel-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: Pro $20/member; 1TB bandwidth incl; $0.15/GB over — source: https://vercel.com/pricing (confidence 0.85)</description>
-    </item>
-    <item>
-      <title>Unstructured — license cost (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/unstructured/</link>
-      <guid isPermaLink="false">obs-unstructured-2026-11-03</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: Open-source library (Apache-2.0); self-hosted, $0 software cost. Managed Platform/Serverless API priced separately. Compute borne by the user. — source: https://docs.unstructured.io/open-source/introduction/overview (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Twilio — sms rate us (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/twilio/</link>
-      <guid isPermaLink="false">obs-twilio-sms-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: $0.0083 per segment + carrier fees — source: https://www.twilio.com/en-us/sms/pricing/us (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>turbopuffer — pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/turbopuffer/</link>
-      <guid isPermaLink="false">obs-turbopuffer-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: $16/mo min; storage $0.33/GB; writes $2/GB; queries $1/PB — source: https://turbopuffer.com/pricing (confidence 0.85)</description>
-    </item>
-    <item>
-      <title>Together AI — gpt oss 120b pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/together-ai/</link>
-      <guid isPermaLink="false">obs-together-ai-2026-11-03</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: gpt-oss-120B $0.15/1M in, $0.60/1M out — source: https://www.together.ai/pricing (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Tigris — storage and egress (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/tigris/</link>
-      <guid isPermaLink="false">obs-tigris-standard-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: storage $0.02/GB-mo, egress $0 — source: https://www.tigrisdata.com/docs/pricing/ (confidence 0.7)</description>
-    </item>
-    <item>
-      <title>OpenAI text-embedding-3-small — token pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/text-embedding-3-small/</link>
-      <guid isPermaLink="false">obs-text-embedding-3-small-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: $0.02/1M input tokens — source: https://developers.openai.com/api/docs/pricing (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>OpenAI text-embedding-3-large — token pricing (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/text-embedding-3-large/</link>
-      <guid isPermaLink="false">obs-text-embedding-3-large-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: $0.13/1M input tokens — source: https://developers.openai.com/api/docs/pricing (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Telnyx — sms rate us (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/telnyx/</link>
-      <guid isPermaLink="false">obs-telnyx-sms-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: $0.004 per segment + carrier fees — source: https://telnyx.com/pricing/messaging (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Tavily — search rate (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/tavily/</link>
-      <guid isPermaLink="false">obs-tavily-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: $8/1k ($0.008/credit); 1k free; $30/mo 10k — source: https://tavily.com/#pricing (confidence 0.8)</description>
     </item>
   </channel>
 </rss>

@@ -1,12 +1,13 @@
 {
-  "as_of": "2026-12-06T23:24:58.531Z",
+  "as_of": "2026-12-06T23:35:34.032Z",
   "url": "https://vendorindex.dev/vendor/posthog/",
   "vendor": {
     "id": "posthog",
     "name": "PostHog",
     "type": "open_source",
     "categories": [
-      "feature-flags"
+      "feature-flags",
+      "product-analytics"
     ],
     "compliance": [
       "soc2",
@@ -33,6 +34,23 @@
   ],
   "observability": null,
   "plans": [
+    {
+      "id": "posthog-analytics",
+      "name": "Analytics (per-event)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {
+        "events": 1000000
+      },
+      "overages": [
+        {
+          "metric": "events",
+          "unit_size": 1,
+          "per_unit": 0.0000343
+        }
+      ],
+      "contact_sales": false
+    },
     {
       "id": "posthog-flags",
       "name": "Flags (free with analytics)",

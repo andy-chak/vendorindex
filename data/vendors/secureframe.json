@@ -1,0 +1,101 @@
+{
+  "as_of": "2026-12-06T23:35:34.032Z",
+  "url": "https://vendorindex.dev/vendor/secureframe/",
+  "vendor": {
+    "id": "secureframe",
+    "name": "Secureframe",
+    "type": "saas",
+    "categories": [
+      "compliance-automation"
+    ],
+    "compliance": [
+      "soc2",
+      "hipaa",
+      "iso27001",
+      "gdpr",
+      "pci"
+    ]
+  },
+  "agent_friction": 20,
+  "sdks": [],
+  "observability": null,
+  "plans": [
+    {
+      "id": "secureframe-fundamentals",
+      "name": "Fundamentals",
+      "base_price": 7500,
+      "billing_period": "year",
+      "included_units": {
+        "seats": 1000000000
+      },
+      "overages": [],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 79.6,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.45,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 100,
+        "weight": 0.12,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.05,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 20,
+        "weight": 0.08,
+        "evidence": [
+          "https://developer.secureframe.com"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 40,
+        "weight": 0.15,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 50,
+      "monthly": 625
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 0,
+    "last_release_at": null,
+    "status_page": "https://status.secureframe.com",
+    "sources": [
+      "https://secureframe.com",
+      "https://status.secureframe.com"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": {
+    "sentiment_index": 48,
+    "divergence": "none"
+  }
+}

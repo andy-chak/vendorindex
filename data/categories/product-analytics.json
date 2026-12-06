@@ -1,0 +1,249 @@
+{
+  "as_of": "2026-12-06T23:35:34.032Z",
+  "url": "https://vendorindex.dev/category/product-analytics/",
+  "category": {
+    "id": "product-analytics",
+    "name": "Product analytics",
+    "usage_metric": "events"
+  },
+  "use_cases": [
+    {
+      "id": "product-analytics",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.38
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.15
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.07
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.15
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "posthog",
+          "total": 89.66,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000000,
+              "monthly": 308.7
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "pa-10m",
+              "name": "10M events/mo",
+              "monthly": 308.7
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "amplitude",
+          "total": 84.21,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000000,
+              "monthly": 720
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "pa-10m",
+              "name": "10M events/mo",
+              "monthly": 720
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "mixpanel",
+          "total": 73.5,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000000,
+              "monthly": 2520
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "pa-10m",
+              "name": "10M events/mo",
+              "monthly": 2520
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "plausible",
+          "total": 63.17,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "pa-10m",
+              "name": "10M events/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    },
+    {
+      "id": "self-hostable-analytics",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.12
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.43
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.07
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.13
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "plausible",
+          "total": 89.1,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "pa-10m",
+              "name": "10M events/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "posthog",
+          "total": 86.43,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000000,
+              "monthly": 308.7
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "pa-10m",
+              "name": "10M events/mo",
+              "monthly": 308.7
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "amplitude",
+          "total": 76.61,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000000,
+              "monthly": 720
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "pa-10m",
+              "name": "10M events/mo",
+              "monthly": 720
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "mixpanel",
+          "total": 45.9,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000000,
+              "monthly": 2520
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "pa-10m",
+              "name": "10M events/mo",
+              "monthly": 2520
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    }
+  ]
+}

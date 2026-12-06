@@ -1,0 +1,114 @@
+{
+  "as_of": "2026-12-06T23:35:34.032Z",
+  "url": "https://vendorindex.dev/vendor/amplitude/",
+  "vendor": {
+    "id": "amplitude",
+    "name": "Amplitude",
+    "type": "saas",
+    "categories": [
+      "product-analytics"
+    ],
+    "compliance": [
+      "soc2",
+      "hipaa",
+      "gdpr"
+    ]
+  },
+  "agent_friction": 80,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "amplitude-analytics",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/amplitude-analytics/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "@amplitude/analytics-node",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/@amplitude/analytics-node",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "amplitude-plus",
+      "name": "Plus (per-MTU, events estimate)",
+      "base_price": 720,
+      "billing_period": "month",
+      "included_units": {
+        "events": 1000000000
+      },
+      "overages": [],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 84.21,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.38,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 71.43,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.07,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 80,
+        "weight": 0.15,
+        "evidence": [
+          "https://amplitude.com/docs"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 85,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 10000000,
+      "monthly": 720
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 23.6,
+    "last_release_at": "2026-10-15",
+    "status_page": "https://status.amplitude.com",
+    "sources": [
+      "https://pypi.org/project/amplitude-analytics/",
+      "https://status.amplitude.com"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": {
+    "sentiment_index": 40,
+    "divergence": "none"
+  }
+}
