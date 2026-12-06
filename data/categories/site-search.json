@@ -1,0 +1,249 @@
+{
+  "as_of": "2026-12-06T23:24:58.531Z",
+  "url": "https://vendorindex.dev/category/site-search/",
+  "category": {
+    "id": "site-search",
+    "name": "Site & product search APIs",
+    "usage_metric": "search_requests"
+  },
+  "use_cases": [
+    {
+      "id": "search-relevance",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.38
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.15
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.07
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.15
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "meilisearch",
+          "total": 90,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ss-1m",
+              "name": "1M searches/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "typesense",
+          "total": 90,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ss-1m",
+              "name": "1M searches/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "elasticsearch",
+          "total": 89.25,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ss-1m",
+              "name": "1M searches/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "algolia",
+          "total": 75.75,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 500
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ss-1m",
+              "name": "1M searches/mo",
+              "monthly": 500
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    },
+    {
+      "id": "self-hostable-search",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.12
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.43
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.07
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.13
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "meilisearch",
+          "total": 90.4,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ss-1m",
+              "name": "1M searches/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "typesense",
+          "total": 90.4,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ss-1m",
+              "name": "1M searches/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "elasticsearch",
+          "total": 89.55,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ss-1m",
+              "name": "1M searches/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "algolia",
+          "total": 47.75,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 500
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ss-1m",
+              "name": "1M searches/mo",
+              "monthly": 500
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    }
+  ]
+}

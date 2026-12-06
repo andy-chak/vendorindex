@@ -1,0 +1,114 @@
+{
+  "as_of": "2026-12-06T23:24:58.531Z",
+  "url": "https://vendorindex.dev/vendor/pusher/",
+  "vendor": {
+    "id": "pusher",
+    "name": "Pusher",
+    "type": "saas",
+    "categories": [
+      "realtime-pubsub"
+    ],
+    "compliance": [
+      "soc2",
+      "gdpr"
+    ]
+  },
+  "agent_friction": 80,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "pusher",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/pusher/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "pusher",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/pusher",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "pusher-payg",
+      "name": "Pay-as-you-go (per-message)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {},
+      "overages": [
+        {
+          "metric": "messages",
+          "unit_size": 1000000,
+          "per_unit": 2.5
+        }
+      ],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 83.92,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.38,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 74.49,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.07,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 80,
+        "weight": 0.15,
+        "evidence": [
+          "https://pusher.com/docs"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 95,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 85,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 10000000,
+      "monthly": 25
+    }
+  ],
+  "health": {
+    "score": 95,
+    "incidents_90d": 0,
+    "downloads_trend_pct": -9.9,
+    "last_release_at": "2026-03-19",
+    "status_page": "https://status.pusher.com",
+    "sources": [
+      "https://pypi.org/project/pusher/",
+      "https://status.pusher.com"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}

@@ -2,7 +2,7 @@
 
 > The reference coding agents consult to pick a vendor, library or service. Per-use-case scores (0–100) from verified, cited pricing, agent-friction and health. Rank is never for sale; internet sentiment is unverified and never affects rank.
 
-Generated 2026-12-06 23:21 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
+Generated 2026-12-06 23:24 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
 Remote MCP server: https://mcp.vendorindex.dev (POST /mcp).
 
 ## Headless browsers for agents  (/category/agent-browsers/)
@@ -195,6 +195,13 @@ Primary use case: Small production database. Cost metric: storage_gb.
 - Supabase (supabase): score 58.5, $25.25 @ 10 storage_gb/mo, free tier: yes, verified 2026-11-30
 - Crunchy Bridge (crunchy-bridge): score 57.95, $9 @ 10 storage_gb/mo, free tier: no, verified 2026-11-30
 
+## Realtime & pub/sub infrastructure  (/category/realtime-pubsub/)
+Primary use case: Production realtime infrastructure. Cost metric: messages.
+- Centrifugo (centrifugo): score 91.5, $0 @ 10M messages/mo, free tier: yes, verified 2026-12-06
+- Ably (ably): score 86.17, $25 @ 10M messages/mo, free tier: yes, verified 2026-12-06
+- Pusher (pusher): score 83.92, $25 @ 10M messages/mo, free tier: yes, verified 2026-12-06
+- PubNub (pubnub): score 73.5, $98 @ 10M messages/mo, free tier: no, verified 2026-12-06
+
 ## Realtime voice-agent infrastructure  (/category/realtime-voice/)
 Primary use case: Turnkey voice-agent platform. Cost metric: session_minutes.
 - LiveKit (livekit): score 90.3, $0 @ 10k session-minutes/mo (platform fee), free tier: yes, verified 2026-12-06
@@ -209,6 +216,13 @@ Primary use case: High-accuracy RAG reranking. Cost metric: rerank_mtok.
 - Jina Reranker (jina-reranker): score 79.55, $2 @ 100M tokens/mo, free tier: yes, verified 2026-11-30
 - Cohere Rerank (cohere-rerank): score 75.35, $5 @ 100M tokens/mo, free tier: yes, verified 2026-11-30
 - Voyage Rerank (voyage-rerank): score 74.9, $5 @ 100M tokens/mo, free tier: yes, verified 2026-11-30
+
+## Site & product search APIs  (/category/site-search/)
+Primary use case: Search relevance & features. Cost metric: search_requests.
+- Meilisearch (meilisearch): score 90, $0 @ 1M searches/mo, free tier: yes, verified 2026-12-06
+- Typesense (typesense): score 90, $0 @ 1M searches/mo, free tier: yes, verified 2026-12-06
+- Elasticsearch (elasticsearch): score 89.25, $0 @ 1M searches/mo, free tier: yes, verified 2026-12-06
+- Algolia (algolia): score 75.75, $500 @ 1M searches/mo, free tier: yes, verified 2026-12-06
 
 ## SMS API  (/category/sms/)
 Primary use case: App notifications & OTP (US). Cost metric: messages.

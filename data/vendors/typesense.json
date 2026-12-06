@@ -1,0 +1,112 @@
+{
+  "as_of": "2026-12-06T23:24:58.531Z",
+  "url": "https://vendorindex.dev/vendor/typesense/",
+  "vendor": {
+    "id": "typesense",
+    "name": "Typesense",
+    "type": "open_source",
+    "categories": [
+      "site-search"
+    ],
+    "compliance": [
+      "soc2"
+    ]
+  },
+  "agent_friction": 80,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "typesense",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/typesense/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "typesense",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/typesense",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "typesense-selfhost",
+      "name": "Self-hosted (open source)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {
+        "search_requests": 1000000000
+      },
+      "overages": [],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 90,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.38,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.07,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 80,
+        "weight": 0.15,
+        "evidence": [
+          "https://typesense.org/docs/"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 1000000,
+      "monthly": 0
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": -7.2,
+    "last_release_at": "2026-11-25",
+    "status_page": "https://status.typesense.org",
+    "sources": [
+      "https://pypi.org/project/typesense/",
+      "https://github.com/typesense/typesense/releases"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": {
+    "sentiment_index": 55,
+    "divergence": "none"
+  }
+}

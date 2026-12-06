@@ -1,0 +1,249 @@
+{
+  "as_of": "2026-12-06T23:24:58.531Z",
+  "url": "https://vendorindex.dev/category/realtime-pubsub/",
+  "category": {
+    "id": "realtime-pubsub",
+    "name": "Realtime & pub/sub infrastructure",
+    "usage_metric": "messages"
+  },
+  "use_cases": [
+    {
+      "id": "realtime-infra",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.38
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.15
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.07
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.15
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "centrifugo",
+          "total": 91.5,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ps-10m",
+              "name": "10M messages/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "ably",
+          "total": 86.17,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000000,
+              "monthly": 25
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ps-10m",
+              "name": "10M messages/mo",
+              "monthly": 25
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "pusher",
+          "total": 83.92,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000000,
+              "monthly": 25
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ps-10m",
+              "name": "10M messages/mo",
+              "monthly": 25
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "pubnub",
+          "total": 73.5,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000000,
+              "monthly": 98
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ps-10m",
+              "name": "10M messages/mo",
+              "monthly": 98
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    },
+    {
+      "id": "cost-efficient-realtime",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.12
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.43
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.07
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.13
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "centrifugo",
+          "total": 91.7,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ps-10m",
+              "name": "10M messages/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "ably",
+          "total": 79.23,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000000,
+              "monthly": 25
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ps-10m",
+              "name": "10M messages/mo",
+              "monthly": 25
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "pusher",
+          "total": 77.18,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000000,
+              "monthly": 25
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ps-10m",
+              "name": "10M messages/mo",
+              "monthly": 25
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "pubnub",
+          "total": 45.9,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000000,
+              "monthly": 98
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "ps-10m",
+              "name": "10M messages/mo",
+              "monthly": 98
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    }
+  ]
+}

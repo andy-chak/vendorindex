@@ -50,6 +50,13 @@
       <description>new: Open-source (Apache-2.0); self-hosted, $0 software. Paid cloud/enterprise is per-seat (~$75/seat). Local flag evaluation keeps user data in your infra. Self-host modeled at $0. — source: https://www.getunleash.io/pricing (confidence 0.85)</description>
     </item>
     <item>
+      <title>Typesense — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/typesense/</link>
+      <guid isPermaLink="false">obs-typesense-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (GPL-3.0); self-hosted, $0 software. Typesense Cloud prices by cluster RAM (from ~$21.60/mo, $0.03/hr) with NO per-search or per-record limits. Self-host modeled at $0. — source: https://typesense.org/pricing/ (confidence 0.85)</description>
+    </item>
+    <item>
       <title>Trigger.dev — per run pricing (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/trigger-dev/</link>
       <guid isPermaLink="false">obs-trigger-dev-2026-12-06</guid>
@@ -118,6 +125,20 @@
       <guid isPermaLink="false">obs-qstash-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: $1 per 100,000 messages pay-as-you-go (free tier included). Among the cheapest for simple message/webhook/schedule workloads. — source: https://upstash.com/pricing/qstash (confidence 0.85)</description>
+    </item>
+    <item>
+      <title>Pusher — per message pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/pusher/</link>
+      <guid isPermaLink="false">obs-pusher-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Pay-as-you-go $2.50/M messages + $15 per 1,000 concurrent connections + $15/1k concurrent channels. Fixed tiers $49-$1,199/mo. Modeled on messages only (connections bite at scale). — source: https://pusher.com/channels/pricing (confidence 0.8)</description>
+    </item>
+    <item>
+      <title>PubNub — pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/pubnub/</link>
+      <guid isPermaLink="false">obs-pubnub-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Priced per monthly active user + transactions (not per-message). Starter $98/mo includes 1,000 MAU with up to 6 months message storage. Modeled at the $98 Starter floor (MAU model, flagged). — source: https://www.pubnub.com/pricing (confidence 0.6)</description>
     </item>
     <item>
       <title>PostHog — pricing (2026-12-06)</title>
@@ -195,6 +216,13 @@
       <guid isPermaLink="false">obs-minio-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: Open-source (AGPL-3.0); self-hosted, $0 software. Storage/compute are the user's. A commercial license + enterprise support (SUBNET) are priced separately. — source: https://github.com/minio/minio/blob/master/LICENSE (confidence 0.9)</description>
+    </item>
+    <item>
+      <title>Meilisearch — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/meilisearch/</link>
+      <guid isPermaLink="false">obs-meilisearch-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (MIT); self-hosted, $0 software. Meilisearch Cloud Build ~$30/mo (50k searches + 100k docs), then $0.40/1k extra searches, $0.30/1k extra docs. Self-host modeled at $0. — source: https://www.meilisearch.com/pricing (confidence 0.85)</description>
     </item>
     <item>
       <title>LiveKit — platform fee (2026-12-06)</title>
@@ -295,6 +323,13 @@
       <description>new: $0.08 per 1,000 characters for Eleven v4 / v3 / Multilingual v2; $0.04/1k for v4 Turbo / Flash. Credit-based plans; API pay-as-you-go. Modeled at the v4 standard rate. — source: https://elevenlabs.io/pricing/api (confidence 0.85)</description>
     </item>
     <item>
+      <title>Elasticsearch — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/elasticsearch/</link>
+      <guid isPermaLink="false">obs-elasticsearch-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Self-hostable under the Elastic License / AGPL; $0 software. Elastic Cloud is resource-based from ~$95/mo. Self-host modeled at $0 (ops/compute borne by the user). — source: https://www.elastic.co/pricing (confidence 0.8)</description>
+    </item>
+    <item>
       <title>Descope — per mau pricing (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/descope/</link>
       <guid isPermaLink="false">obs-descope-2026-12-06</guid>
@@ -344,6 +379,13 @@
       <description>new: Tailored flat-rate or Interchange++ contracts; no public numeric card-transaction rate (contact sales). No setup or account-maintenance fees. — source: https://www.checkout.com/pricing (confidence 0.8)</description>
     </item>
     <item>
+      <title>Centrifugo — license cost (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/centrifugo/</link>
+      <guid isPermaLink="false">obs-centrifugo-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: Open-source (MIT); $0 software. You run the server (+ Redis for scale-out); compute is yours. No per-message billing. A commercial 'Centrifugo PRO' add-on exists. — source: https://github.com/centrifugal/centrifugo/blob/master/LICENSE (confidence 0.9)</description>
+    </item>
+    <item>
       <title>Cartesia — per 1k char pricing (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/cartesia/</link>
       <guid isPermaLink="false">obs-cartesia-2026-12-06</guid>
@@ -372,11 +414,25 @@
       <description>new: Universal-2 async $0.15/hr ($0.0025/min); STT-3.7 $0.21/hr; streaming realtime $0.30/hr ($0.005/min); voice-agent realtime $0.45/hr. Modeled at Universal-2 async. — source: https://www.assemblyai.com/pricing (confidence 0.9)</description>
     </item>
     <item>
+      <title>Algolia — per search pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/algolia/</link>
+      <guid isPermaLink="false">obs-algolia-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: $0.50 per 1,000 searches + $0.40 per 1,000 records. At 1M searches/mo = $500 (plus record storage). Free tier for small apps. — source: https://www.algolia.com/pricing (confidence 0.85)</description>
+    </item>
+    <item>
       <title>Adyen — transaction fee (2026-12-06)</title>
       <link>https://vendorindex.dev/vendor/adyen/</link>
       <guid isPermaLink="false">obs-adyen-2026-12-06</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <description>new: Interchange++: $0.13 processing fee + 0.60% markup over interchange for Visa/Mastercard. Effective all-in rate varies by card mix (~2.1-2.6% typical). Modeled at ~2.6% + $0.13 all-in estimate (flagged). — source: https://www.adyen.com/pricing (confidence 0.6)</description>
+    </item>
+    <item>
+      <title>Ably — per message pricing (2026-12-06)</title>
+      <link>https://vendorindex.dev/vendor/ably/</link>
+      <guid isPermaLink="false">obs-ably-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>new: $2.50 per million messages + $1.00/M connection-minutes + $1.00/M channel-minutes (volume discounts to $0.50/M messages). Free tier, Standard $29/mo, Pro $399/mo. Modeled on messages only. — source: https://ably.com/pricing (confidence 0.8)</description>
     </item>
     <item>
       <title>Zep — monthly pricing (2026-11-30)</title>
@@ -510,62 +566,6 @@
       <guid isPermaLink="false">obs-tavily-2026-11-02</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>new: $8/1k ($0.008/credit); 1k free; $30/mo 10k — source: https://tavily.com/#pricing (confidence 0.8)</description>
-    </item>
-    <item>
-      <title>Supabase — base price (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/supabase/</link>
-      <guid isPermaLink="false">obs-supabase-db-pro-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: 25 — source: https://supabase.com/pricing (confidence 0.85)</description>
-    </item>
-    <item>
-      <title>Supabase — base price (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/supabase/</link>
-      <guid isPermaLink="false">obs-supabase-auth-pro-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: 25 — source: https://supabase.com/pricing (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Supabase — included mau (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/supabase/</link>
-      <guid isPermaLink="false">obs-supabase-auth-free-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: 50000 — source: https://supabase.com/pricing (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Stripe — transaction fee (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/stripe/</link>
-      <guid isPermaLink="false">obs-stripe-standard-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: 2.9% + $0.30 — source: https://stripe.com/pricing (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Steel — license cost (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/steel/</link>
-      <guid isPermaLink="false">obs-steel-2026-11-04</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: Steel browser core is open-source (Apache-2.0); self-hosted, $0 software cost. Cloud: Launch free tier / $0.10 per browser-hour; Scale $250/mo at $0.08/hr. Compute borne by the user when self-hosted. — source: https://steel.dev/pricing (confidence 0.85)</description>
-    </item>
-    <item>
-      <title>Amazon SES — overage (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/amazon-ses/</link>
-      <guid isPermaLink="false">obs-ses-standard-base-2026-10-14</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: 0.1 — source: https://aws.amazon.com/ses/pricing (confidence 1)</description>
-    </item>
-    <item>
-      <title>Amazon SES — overage (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/amazon-ses/</link>
-      <guid isPermaLink="false">obs-ses-standard-2026-11-01</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>unchanged: 0.1 — source: https://aws.amazon.com/ses/pricing/ (confidence 0.9)</description>
-    </item>
-    <item>
-      <title>Serper — search rate (2026-11-30)</title>
-      <link>https://vendorindex.dev/vendor/serper/</link>
-      <guid isPermaLink="false">obs-serper-2026-11-02</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>new: ~$1/1k (lowest cost); 2.5k free — source: https://serper.dev (confidence 0.6)</description>
     </item>
   </channel>
 </rss>
