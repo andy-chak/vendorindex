@@ -1,0 +1,117 @@
+{
+  "as_of": "2026-12-06T19:38:39.130Z",
+  "url": "https://vendorindex.dev/vendor/elevenlabs/",
+  "vendor": {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "type": "saas",
+    "categories": [
+      "voice-tts"
+    ],
+    "compliance": [
+      "soc2",
+      "gdpr"
+    ]
+  },
+  "agent_friction": 90,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "elevenlabs",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/elevenlabs/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "@elevenlabs/elevenlabs-js",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/@elevenlabs/elevenlabs-js",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "elevenlabs-standard",
+      "name": "v4 standard (per-1k-char)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {},
+      "overages": [
+        {
+          "metric": "characters",
+          "unit_size": 1000,
+          "per_unit": 0.08
+        }
+      ],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 84.9,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.4,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 49.22,
+        "weight": 0.13,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.07,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 90,
+        "weight": 0.15,
+        "evidence": [
+          "https://elevenlabs.io/docs"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 1000000,
+      "monthly": 80
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 7.3,
+    "last_release_at": "2026-12-02",
+    "status_page": "https://status.elevenlabs.io",
+    "sources": [
+      "https://pypi.org/project/elevenlabs/",
+      "https://status.elevenlabs.io"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": {
+    "sentiment_index": 55,
+    "divergence": "none"
+  }
+}

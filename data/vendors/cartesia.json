@@ -1,0 +1,116 @@
+{
+  "as_of": "2026-12-06T19:38:39.130Z",
+  "url": "https://vendorindex.dev/vendor/cartesia/",
+  "vendor": {
+    "id": "cartesia",
+    "name": "Cartesia",
+    "type": "saas",
+    "categories": [
+      "voice-tts"
+    ],
+    "compliance": [
+      "soc2"
+    ]
+  },
+  "agent_friction": 80,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "cartesia",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/cartesia/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "@cartesia/cartesia-js",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/@cartesia/cartesia-js",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "cartesia-sonic",
+      "name": "Sonic (per-1k-char)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {},
+      "overages": [
+        {
+          "metric": "characters",
+          "unit_size": 1000,
+          "per_unit": 0.038
+        }
+      ],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 87.66,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.4,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 82.03,
+        "weight": 0.13,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.07,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 80,
+        "weight": 0.15,
+        "evidence": [
+          "https://docs.cartesia.ai"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 1000000,
+      "monthly": 38
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 8.2,
+    "last_release_at": "2026-12-04",
+    "status_page": null,
+    "sources": [
+      "https://pypi.org/project/cartesia/",
+      "https://docs.cartesia.ai"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": {
+    "sentiment_index": 52,
+    "divergence": "none"
+  }
+}

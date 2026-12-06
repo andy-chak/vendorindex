@@ -1,0 +1,118 @@
+{
+  "as_of": "2026-12-06T19:38:39.130Z",
+  "url": "https://vendorindex.dev/vendor/assemblyai/",
+  "vendor": {
+    "id": "assemblyai",
+    "name": "AssemblyAI",
+    "type": "saas",
+    "categories": [
+      "voice-stt"
+    ],
+    "compliance": [
+      "soc2",
+      "hipaa",
+      "gdpr"
+    ]
+  },
+  "agent_friction": 80,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "assemblyai",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/assemblyai/",
+      "official": true
+    },
+    {
+      "language": "typescript",
+      "package": "assemblyai",
+      "registry": "npm",
+      "url": "https://www.npmjs.com/package/assemblyai",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "assemblyai-universal",
+      "name": "Universal-2 async (per-minute)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {},
+      "overages": [
+        {
+          "metric": "audio_minutes",
+          "unit_size": 1,
+          "per_unit": 0.0025
+        }
+      ],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 86.26,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 100,
+        "weight": 0.35,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 84.38,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.08,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 80,
+        "weight": 0.17,
+        "evidence": [
+          "https://www.assemblyai.com/docs"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 10000,
+      "monthly": 25
+    }
+  ],
+  "health": {
+    "score": 100,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 4.4,
+    "last_release_at": "2026-12-04",
+    "status_page": "https://status.assemblyai.com",
+    "sources": [
+      "https://pypi.org/project/assemblyai/",
+      "https://status.assemblyai.com"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": {
+    "sentiment_index": 50,
+    "divergence": "none"
+  }
+}

@@ -2,7 +2,7 @@
 
 > The reference coding agents consult to pick a vendor, library or service. Per-use-case scores (0–100) from verified, cited pricing, agent-friction and health. Rank is never for sale; internet sentiment is unverified and never affects rank.
 
-Generated 2026-12-06 18:53 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
+Generated 2026-12-06 19:38 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
 Remote MCP server: https://mcp.vendorindex.dev (POST /mcp).
 
 ## Headless browsers for agents  (/category/agent-browsers/)
@@ -192,6 +192,22 @@ Primary use case: RAG / embeddings store. Cost metric: storage_gb.
 - turbopuffer (turbopuffer): score 66.1, $17.65 @ Starter prod (~5 GB, 1M queries/mo), free tier: no, verified 2026-11-30
 - Weaviate (weaviate): score 60.42, $45.60 @ Starter prod (~5 GB, 1M queries/mo), free tier: no, verified 2026-11-30
 - Pinecone (pinecone): score 53, $51.65 @ Starter prod (~5 GB, 1M queries/mo), free tier: no, verified 2026-11-30
+
+## Speech-to-text APIs  (/category/voice-stt/)
+Primary use case: Realtime transcription (voice agents, captions). Cost metric: audio_minutes.
+- AssemblyAI (assemblyai): score 86.26, $25 @ 10k audio-minutes/mo, free tier: yes, verified 2026-12-06
+- Deepgram (deepgram): score 84.1, $48 @ 10k audio-minutes/mo, free tier: yes, verified 2026-12-06
+- Google Cloud Speech-to-Text (google-stt): score 67.1, $160 @ 10k audio-minutes/mo, free tier: yes, verified 2026-12-06
+- OpenAI Transcribe (openai-transcribe): score 62.08, $60 @ 10k audio-minutes/mo, free tier: yes, verified 2026-12-06
+- Whisper (self-hosted) (whisper): score 53.05, $0 @ 10k audio-minutes/mo, free tier: yes, verified 2026-12-06
+
+## Text-to-speech APIs  (/category/voice-tts/)
+Primary use case: Realtime voice-agent quality (low latency). Cost metric: characters.
+- Deepgram (deepgram): score 88.48, $30 @ 1M characters/mo, free tier: yes, verified 2026-12-06
+- Cartesia (cartesia): score 87.66, $38 @ 1M characters/mo, free tier: yes, verified 2026-12-06
+- OpenAI TTS (openai-tts): score 87, $15 @ 1M characters/mo, free tier: yes, verified 2026-12-06
+- ElevenLabs (elevenlabs): score 84.9, $80 @ 1M characters/mo, free tier: yes, verified 2026-12-06
+- Hume (hume): score 75.5, $143 @ 1M characters/mo, free tier: no, verified 2026-12-06
 
 ## Web scraping & extraction  (/category/web-scraping/)
 Primary use case: Clean content for agents. Cost metric: pages.

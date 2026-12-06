@@ -1,0 +1,293 @@
+{
+  "as_of": "2026-12-06T19:38:39.130Z",
+  "url": "https://vendorindex.dev/category/voice-tts/",
+  "category": {
+    "id": "voice-tts",
+    "name": "Text-to-speech APIs",
+    "usage_metric": "characters"
+  },
+  "use_cases": [
+    {
+      "id": "realtime-voice-quality",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.4
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.13
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.07
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.15
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "deepgram",
+          "total": 88.48,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 30
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "tts-1m",
+              "name": "1M characters/mo",
+              "monthly": 30
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "cartesia",
+          "total": 87.66,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 38
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "tts-1m",
+              "name": "1M characters/mo",
+              "monthly": 38
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "openai-tts",
+          "total": 87,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 15
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "tts-1m",
+              "name": "1M characters/mo",
+              "monthly": 15
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "elevenlabs",
+          "total": 84.9,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 80
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "tts-1m",
+              "name": "1M characters/mo",
+              "monthly": 80
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "hume",
+          "total": 75.5,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 143
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "tts-1m",
+              "name": "1M characters/mo",
+              "monthly": 143
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    },
+    {
+      "id": "bulk-tts",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.12
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.45
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.08
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.15
+        },
+        {
+          "dimension": "health",
+          "weight": 0.1
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "openai-tts",
+          "total": 86,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 15
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "tts-1m",
+              "name": "1M characters/mo",
+              "monthly": 15
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "deepgram",
+          "total": 83.73,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 30
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "tts-1m",
+              "name": "1M characters/mo",
+              "monthly": 30
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "cartesia",
+          "total": 80.91,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 38
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "tts-1m",
+              "name": "1M characters/mo",
+              "monthly": 38
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "elevenlabs",
+          "total": 67.65,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 80
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "tts-1m",
+              "name": "1M characters/mo",
+              "monthly": 80
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "hume",
+          "total": 43,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 1000000,
+              "monthly": 143
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "tts-1m",
+              "name": "1M characters/mo",
+              "monthly": 143
+            }
+          ],
+          "free_tier": false,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    }
+  ]
+}

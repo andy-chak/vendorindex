@@ -44,6 +44,10 @@
   <url><loc>https://vendorindex.dev/task/send-transactional-email-from-nextjs/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/category/vector-databases/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/compare/chroma-vs-qdrant-vs-turbopuffer/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/category/voice-stt/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/compare/assemblyai-vs-deepgram-vs-google-stt/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/category/voice-tts/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/compare/deepgram-vs-cartesia-vs-openai-tts/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/category/web-scraping/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/compare/scrapingbee-vs-apify-vs-browserbase/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/category/web-search/</loc><lastmod>2026-11-30</lastmod></url>
@@ -55,6 +59,7 @@
   <url><loc>https://vendorindex.dev/vendor/apify/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/appsignal/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/arize-phoenix/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/assemblyai/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/auth0/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/aws-textract/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/axiom/</loc><lastmod>2026-11-30</lastmod></url>
@@ -71,6 +76,7 @@
   <url><loc>https://vendorindex.dev/vendor/browserbase/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/browserless/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/bugsnag/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/cartesia/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/cerebras/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/chroma/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/claude-haiku-5-5/</loc><lastmod>2026-11-30</lastmod></url>
@@ -87,10 +93,12 @@
   <url><loc>https://vendorindex.dev/vendor/crunchy-bridge/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/datadog/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/daytona/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/deepgram/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/deepinfra/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/deepseek-v4/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/docling/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/e2b/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/elevenlabs/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/exa/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/extend/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/fal/</loc><lastmod>2026-11-30</lastmod></url>
@@ -102,12 +110,14 @@
   <url><loc>https://vendorindex.dev/vendor/gemini-embedding/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/google-document-ai/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/google-imagen/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/google-stt/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/gpt-6-astra/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/gpt-6-luna/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/grafana/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/groq/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/helicone/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/honeybadger/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/hume/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/hyperbrowser/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/ideogram/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/jina-embeddings-v5/</loc><lastmod>2026-11-30</lastmod></url>
@@ -133,6 +143,8 @@
   <url><loc>https://vendorindex.dev/vendor/netlify/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/newrelic/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/openai-images/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/openai-transcribe/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/openai-tts/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/openrouter/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/opik/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/paddle/</loc><lastmod>2026-11-30</lastmod></url>
@@ -178,6 +190,7 @@
   <url><loc>https://vendorindex.dev/vendor/voyage-4-lite/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/voyage-rerank/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/weaviate/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vendorindex.dev/vendor/whisper/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/workos/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vendorindex.dev/vendor/zep/</loc><lastmod>2026-11-30</lastmod></url>
 </urlset>

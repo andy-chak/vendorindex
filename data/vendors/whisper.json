@@ -1,0 +1,100 @@
+{
+  "as_of": "2026-12-06T19:38:39.130Z",
+  "url": "https://vendorindex.dev/vendor/whisper/",
+  "vendor": {
+    "id": "whisper",
+    "name": "Whisper (self-hosted)",
+    "type": "open_source",
+    "categories": [
+      "voice-stt"
+    ],
+    "compliance": []
+  },
+  "agent_friction": 90,
+  "sdks": [
+    {
+      "language": "python",
+      "package": "openai-whisper",
+      "registry": "pypi",
+      "url": "https://pypi.org/project/openai-whisper/",
+      "official": true
+    }
+  ],
+  "observability": null,
+  "plans": [
+    {
+      "id": "whisper-selfhost",
+      "name": "Self-hosted (open source)",
+      "base_price": 0,
+      "billing_period": "month",
+      "included_units": {
+        "audio_minutes": 1000000000
+      },
+      "overages": [],
+      "contact_sales": false
+    }
+  ],
+  "score": {
+    "total": 53.05,
+    "dimensions": [
+      {
+        "dimension": "fit",
+        "value": 0,
+        "weight": 0.35,
+        "evidence": []
+      },
+      {
+        "dimension": "cost",
+        "value": 100,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "integration",
+        "value": 0,
+        "weight": 0.08,
+        "evidence": []
+      },
+      {
+        "dimension": "agent_friction",
+        "value": 90,
+        "weight": 0.17,
+        "evidence": [
+          "https://github.com/openai/whisper#readme"
+        ]
+      },
+      {
+        "dimension": "health",
+        "value": 85,
+        "weight": 0.15,
+        "evidence": []
+      },
+      {
+        "dimension": "lock_in",
+        "value": 100,
+        "weight": 0.1,
+        "evidence": []
+      }
+    ]
+  },
+  "costs": [
+    {
+      "volume": 10000,
+      "monthly": 0
+    }
+  ],
+  "health": {
+    "score": 85,
+    "incidents_90d": 0,
+    "downloads_trend_pct": 9.9,
+    "last_release_at": "2025-06-26",
+    "status_page": null,
+    "sources": [
+      "https://pypi.org/project/openai-whisper/",
+      "https://github.com/openai/whisper"
+    ],
+    "captured_at": "2026-12-06"
+  },
+  "last_verified": "2026-12-06",
+  "internet_unverified": null
+}

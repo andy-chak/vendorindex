@@ -1,0 +1,293 @@
+{
+  "as_of": "2026-12-06T19:38:39.130Z",
+  "url": "https://vendorindex.dev/category/voice-stt/",
+  "category": {
+    "id": "voice-stt",
+    "name": "Speech-to-text APIs",
+    "usage_metric": "audio_minutes"
+  },
+  "use_cases": [
+    {
+      "id": "realtime-transcription",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.35
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.15
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.08
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.17
+        },
+        {
+          "dimension": "health",
+          "weight": 0.15
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "assemblyai",
+          "total": 86.26,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 25
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "stt-10k",
+              "name": "10k audio-minutes/mo",
+              "monthly": 25
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "deepgram",
+          "total": 84.1,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 48
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "stt-10k",
+              "name": "10k audio-minutes/mo",
+              "monthly": 48
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "google-stt",
+          "total": 67.1,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 160
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "stt-10k",
+              "name": "10k audio-minutes/mo",
+              "monthly": 160
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "openai-transcribe",
+          "total": 62.08,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 60
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "stt-10k",
+              "name": "10k audio-minutes/mo",
+              "monthly": 60
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "whisper",
+          "total": 53.05,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "stt-10k",
+              "name": "10k audio-minutes/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    },
+    {
+      "id": "batch-transcription",
+      "weights": [
+        {
+          "dimension": "fit",
+          "weight": 0.12
+        },
+        {
+          "dimension": "cost",
+          "weight": 0.45
+        },
+        {
+          "dimension": "integration",
+          "weight": 0.08
+        },
+        {
+          "dimension": "agent_friction",
+          "weight": 0.15
+        },
+        {
+          "dimension": "health",
+          "weight": 0.1
+        },
+        {
+          "dimension": "lock_in",
+          "weight": 0.1
+        }
+      ],
+      "ranking": [
+        {
+          "vendor": "whisper",
+          "total": 89,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 0
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "stt-10k",
+              "name": "10k audio-minutes/mo",
+              "monthly": 0
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "assemblyai",
+          "total": 81.97,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 25
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "stt-10k",
+              "name": "10k audio-minutes/mo",
+              "monthly": 25
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "deepgram",
+          "total": 75.5,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 48
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "stt-10k",
+              "name": "10k audio-minutes/mo",
+              "monthly": 48
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "openai-transcribe",
+          "total": 69.13,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 60
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "stt-10k",
+              "name": "10k audio-minutes/mo",
+              "monthly": 60
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        },
+        {
+          "vendor": "google-stt",
+          "total": 38.25,
+          "insufficient_data": false,
+          "costs": [
+            {
+              "volume": 10000,
+              "monthly": 160
+            }
+          ],
+          "profile_costs": [
+            {
+              "id": "stt-10k",
+              "name": "10k audio-minutes/mo",
+              "monthly": 160
+            }
+          ],
+          "free_tier": true,
+          "last_verified": "2026-12-06",
+          "staleness": "fresh",
+          "divergence": "none"
+        }
+      ]
+    }
+  ]
+}
