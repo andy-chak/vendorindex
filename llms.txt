@@ -8,6 +8,7 @@
 - Full catalog in one fetch (plain text): /llms-full.txt
 - Category rankings: /data/categories/<category>.json
 - Vendor detail: /data/vendors/<vendor>.json
+- Credits & discounts (startup programs, VC perks, trials): /data/deals.json
 - Price/data-change feed (RSS): /feed.xml
 - MCP server (tools: search/compare/recommend/rank): https://mcp.vendorindex.dev (POST /mcp)
 - Agent card (A2A-style): /.well-known/agent-card.json
@@ -18,6 +19,7 @@
 - Category rankings: /category/<category>/
 - Head-to-head: /compare/<a>-vs-<b>-vs-<c>/
 - Vendor detail: /vendor/<vendor>/
+- Credits & discounts: /deals/
 
 Every number links to a source and a "verified on" date. Pricing is stored as structured
 rates and computed at your usage, not copied from a tier table.

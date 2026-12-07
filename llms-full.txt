@@ -2,7 +2,7 @@
 
 > The reference coding agents consult to pick a vendor, library or service. Per-use-case scores (0–100) from verified, cited pricing, agent-friction and health. Rank is never for sale; internet sentiment is unverified and never affects rank.
 
-Generated 2026-12-06 23:35 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
+Generated 2026-12-07 03:43 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
 Remote MCP server: https://mcp.vendorindex.dev (POST /mcp).
 
 ## Headless browsers for agents  (/category/agent-browsers/)
@@ -318,6 +318,20 @@ Primary use case: Web search for agents / RAG. Cost metric: searches.
 - Serper (serper): score 47.5, $0 @ 1k searches/mo, free tier: yes, verified 2026-11-30
 - Brave Search API (brave-search): score 40.59, $0 @ 1k searches/mo, free tier: yes, verified 2026-11-30
 - SerpApi (serpapi): score 26.5, $11.25 @ 1k searches/mo, free tier: yes, verified 2026-11-30
+
+## Credits & discounts  (/deals/)
+Eligibility-gated offers (startup programs, VC perks, discounts, trials). Display-only — never affect rank. Structured: /data/deals.json.
+- Vercel (vercel): Up to $30,000 in Vercel credits (Flexible Commitment) [startup_credits], eligibility: Series A or earlier startups affiliated with an approved Vercel for Startups partner (accelerator or VC), applying within 12 months of their latest round, new to the program. Grants Enterprise-tier access + startup support. Up to ~50% usable on AI Gateway per month; unused credits expire after 1 year., source https://vercel.com/startups
+- Twilio (twilio): Twilio + Segment credits via the Segment Startup Program [startup_credits], eligibility: Early-stage startups, typically under 2 years old and under ~$5M raised, not current paying customers. Includes Twilio credits and free Segment access., source https://segment.com/industry/startups/
+- Stytch (stytch): Free until Series A or 3 years post-incorporation (whichever comes first) [extended_trial], eligibility: Early-stage startups: unlimited use of Stytch auth, authorization and fraud prevention free until you raise a Series A or reach 3 years from incorporation, whichever comes first. Includes developer support., source https://changelog.stytch.com/announcements/2024-11-22-updated-self-serve-pricing
+- Sentry (sentry): Up to $5,000 in Sentry credits for early-stage startups [startup_credits], eligibility: Startups founded in the last 2 years, having raised under $5M, and new to paying for Sentry (must create a free Sentry org first). No VC referral required. Credits expire after 12 months; includes priority support., source https://sentry.io/for/startups/
+- Pinecone (pinecone): Free Standard tier + usage credits via the Pinecone Startup Program [startup_credits], eligibility: New Pinecone customers with fewer than 100 employees, at Series A or earlier. Includes free Standard tier with Pro Support (any cloud/region, RBAC, backups, dedicated Slack) plus usage credits and discounts. No equity required., source https://www.pinecone.io/startup-program/
+- New Relic (newrelic): Free New Relic platform access via New Relic for Startups [extended_trial], eligibility: Qualified Series A or earlier startups, via a VC/accelerator referral or direct application. Includes free platform access, 5 users, generous monthly data ingest, every New Relic AI feature, onboarding and engineering office hours., source https://newrelic.com/startups
+- Neon (neon): Up to $200K in Neon + Databricks credits (tiered by stage) [startup_credits], eligibility: Self-funded startups (< $1M funding) get up to $1,000 in Neon credits; VC-backed startups (≥ $1M raised) or those in a recognized accelerator (e.g. Y Combinator) get up to $200K combined Neon + Databricks credits. Early-stage product/MVP. Credits valid 12 months from acceptance., source https://neon.com/startups
+- MongoDB Atlas Vector Search (mongodb-atlas-vector): Up to $15,000 in Atlas credits via MongoDB for Startups [startup_credits], eligibility: Startups 7 years old or younger, Series B or earlier, building a single software product (not agencies/dev shops), with an active site + LinkedIn. New and existing Atlas users eligible. Credit amount depends on stage and VC/accelerator partner; credits valid 12 months (6 months for the $500 tier), Atlas usage only., source https://www.mongodb.com/solutions/startups
+- Datadog (datadog): Credits + extended free trial via Datadog for Startups [startup_credits], eligibility: Startups in a partner accelerator, incubator or VC portfolio, under a funding/age cap set per partner. Credit amount depends on the partner tier., source https://www.datadoghq.com/partner/
+- Clerk (clerk): Discounted Clerk Pro for early-stage startups [discount], eligibility: Teams up to 1 year after launch with up to $5M in venture funding. Discount period starts on approval. Note Clerk's standard free tier (50k monthly active users + 100 monthly active orgs) already covers many early teams before Pro applies., source https://clerk.com/startups
+- Auth0 (auth0): One year free of the Auth0 B2B Professional plan (up to 100k MAU) [extended_trial], eligibility: Venture-backed startups with under $5M funding, under $1M ARR, and under 2 years from incorporation. Not valid for existing paid Auth0/Okta customers or prior Auth0 for Startups members. Grants the full B2B Professional plan free for 1 year., source https://auth0.com/startups
 
 ## Notes
 - Prices are stored as structured rates and computed at the stated volume, not copied from a tier table.
