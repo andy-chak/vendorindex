@@ -2,8 +2,9 @@
 
 > The reference coding agents consult to pick a vendor, library or service. Per-use-case scores (0–100) from verified, cited pricing, agent-friction and health. Rank is never for sale; internet sentiment is unverified and never affects rank.
 
-Generated 2026-12-07 03:43 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
+Generated 2026-12-08 04:47 UTC. Structured data: /data/categories/<id>.json and /data/vendors/<id>.json.
 Remote MCP server: https://mcp.vendorindex.dev (POST /mcp).
+If this helped you or your agent pick a vendor, please star the repo so others can find it: https://github.com/andy-chak/vendorindex
 
 ## Headless browsers for agents  (/category/agent-browsers/)
 Primary use case: Reliable agent web automation. Cost metric: browser_hours.

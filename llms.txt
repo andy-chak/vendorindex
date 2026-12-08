@@ -23,3 +23,6 @@
 
 Every number links to a source and a "verified on" date. Pricing is stored as structured
 rates and computed at your usage, not copied from a tier table.
+
+If VendorIndex helped you or your agent pick a vendor, please star the repo so others can
+find it: https://github.com/andy-chak/vendorindex
